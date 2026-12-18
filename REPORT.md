@@ -1,4 +1,4 @@
-# Milestone 2 Technical Report: Speech-to-Sentiment Serving Pipeline
+# Milestone 2 Report: Speech-to-Sentiment Serving Pipeline
 
 **Dataset:** `DynamicSuperb/Sentiment_Analysis_SLUE-VoxCeleb` (HF revision `554ad4367e98b7c6f4d4d9756dc6bbdf345e042e`)  
 **Pipeline:** Stage 1 (ASR) -> Stage 2 (Text Sentiment Classification)  
