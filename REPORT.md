@@ -218,7 +218,7 @@ Each stage was profiled across **4 variants x 4 CPU configs (`1, 2, 4, 8` cores,
 
 `t7/profile_all.sh` ran online open-loop evaluations on `test_slice` (120 s per rate across `0.05, 0.10, 0.15, 0.20 RPS`, `SLO = 55,111.72 ms`). **24 configurations completed** (+ 1 partial up to `0.15 RPS`), all at **Cost = 6 CPU cores** (`b=4`, `(ac=2, sc=4)` and `(ac=4, sc=2)`). Offline full 16-config + 4 gold-ablation numbers on all 1,500 `test_slice` samples are in Section 1.3.
 
-### 7.1 Completed End-to-End Online Configurations (`t7/profiles/results/end_to_end/`)
+### Completed End-to-End Online Configurations (`t7/t7_report_end_to_end.csv`)
 
 | ASR Variant | Sentiment Variant | Batch | ASR / Sent Cores (Cost) | Max TP Meeting SLO (RPS) | p50 @ Max SLO (ms) | p95 @ Max SLO (ms) | p99 @ Max SLO (ms) | p95 @ 0.20 RPS (ms) | SLO @ 0.20 RPS | Offline Macro-F1 (n=1500) |
 |---|---|---:|---:|---:|---:|---:|---:|---:|:---:|---:|
@@ -271,10 +271,28 @@ Each stage was profiled across **4 variants x 4 CPU configs (`1, 2, 4, 8` cores,
 | `whisper-tiny-onnx` | `tabularisai` | 4 | 4 / 2 (6) | 0.20 | — | 55,108.4 | — | 55,108.4 | Yes | 0.3304 |
 | `whisper-tiny-onnx` | `tabularisai` | 4 | 4 / 4 (8) | 0.15 | — | 41,311.9 | — | 57,048.7 | No | 0.3304 |
 
-### 7.2 Gold-Input Ablation & Error Attribution
+### Gold-Input Ablation & Error Attribution (`t7/t7_report_gold_ablation.csv`)
+
+| ASR Variant | Sentiment Variant | Batch | ASR Cores | Sentiment Cores | Cost | Max TP Meeting SLO | p50 @ Max SLO | p95 @ Max SLO | p99 @ Max SLO | p50 @ 0.20 RPS | p95 @ 0.20 RPS | p99 @ 0.20 RPS | Throughput @ 0.20 RPS | SLO @ 0.20 RPS |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|:---:|
+| whisper-large-v3 (pseudo-gold) | cardiffnlp | 4 | 0 | 2.0 | 2.0 | 0.2 | 494.89 | 877.44 | 1043.84 | 494.89 | 877.44 | 1043.84 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | cardiffnlp | 4 | 0 | 4.0 | 4.0 | 0.2 | 293.45 | 586.5 | 593.04 | 293.45 | 586.5 | 593.04 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | cardiffnlp | 8 | 0 | 4.0 | 4.0 | 0.2 | 399.95 | 583.19 | 734.89 | 399.95 | 583.19 | 734.89 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | distilbert | 4 | 0 | 2.0 | 2.0 | 0.2 | 292.5 | 489.02 | 565.34 | 292.5 | 489.02 | 565.34 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | distilbert | 4 | 0 | 4.0 | 4.0 | 0.2 | 194.26 | 291.08 | 371.01 | 194.26 | 291.08 | 371.01 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | distilbert | 8 | 0 | 4.0 | 4.0 | 0.2 | 187.12 | 377.79 | 396.89 | 187.12 | 377.79 | 396.89 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | siebert | 4 | 0 | 2.0 | 2.0 | 0.2 | 1586.91 | 2469.83 | 3407.9 | 1586.91 | 2469.83 | 3407.9 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | siebert | 4 | 0 | 4.0 | 4.0 | 0.2 | 788.15 | 1376.0 | 1703.75 | 788.15 | 1376.0 | 1703.75 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | siebert | 8 | 0 | 4.0 | 4.0 | 0.2 | 739.9 | 1261.09 | 1520.34 | 739.9 | 1261.09 | 1520.34 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | tabularisai | 4 | 0 | 2.0 | 2.0 | 0.2 | 391.33 | 597.04 | 744.48 | 391.33 | 597.04 | 744.48 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | tabularisai | 4 | 0 | 4.0 | 4.0 | 0.2 | 190.43 | 303.45 | 367.31 | 190.43 | 303.45 | 367.31 | 0.2 | True |
+| whisper-large-v3 (pseudo-gold) | tabularisai | 8 | 0 | 4.0 | 4.0 | 0.2 | 197.38 | 478.79 | 574.62 | 0.2 | 197.38 | 478.79 | 0.2 | True |
+
+
 Comparing `pseudo_gold` (`whisper-large-v3`) against end-to-end ASR outputs on `test_slice` (Section 1.3):
 - **Downstream Sentiment dominates total error:** Switching sentiment model changes Macro-F1 by **~0.27–0.30** (`cardiffnlp` `0.5765–0.6056` vs. `siebert` `0.3060–0.3208`), whereas switching ASR model changes Macro-F1 by only **~0.01–0.03** (`s2t-small-librispeech` loses at most `+0.0172` Macro-F1 with `cardiffnlp` and `+0.0233` with `distilbert` despite a 0.6792 WER).
 - Remarkably, `cardiffnlp` with `whisper-tiny-onnx` (`0.6056`), `avent-iq-whisper` (`0.5958`), and `whisper-tiny` (`0.5956`) slightly outperforms `cardiffnlp + pseudo_gold` (`0.5937`, negative gap `-0.0019` to `-0.0119`).
+
 
 ### 7.3 Key Analytical Questions (T7)
 1. **Do multiple configurations meet the SLA?**  

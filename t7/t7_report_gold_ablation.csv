@@ -1,0 +1,13 @@
+ASR Variant,Sentiment Variant,Batch,ASR Cores,Sentiment Cores,Cost,Max TP Meeting SLO,p50 @ Max SLO,p95 @ Max SLO,p99 @ Max SLO,p50 @ 0.20 RPS,p95 @ 0.20 RPS,p99 @ 0.20 RPS,Throughput @ 0.20 RPS,SLO @ 0.20 RPS
+whisper-large-v3 (pseudo-gold),cardiffnlp,4,0,2.0,2.0,0.2,494.89,877.44,1043.84,494.89,877.44,1043.84,0.2,True
+whisper-large-v3 (pseudo-gold),cardiffnlp,4,0,4.0,4.0,0.2,293.45,586.5,593.04,293.45,586.5,593.04,0.2,True
+whisper-large-v3 (pseudo-gold),cardiffnlp,8,0,4.0,4.0,0.2,399.95,583.19,734.89,399.95,583.19,734.89,0.2,True
+whisper-large-v3 (pseudo-gold),distilbert,4,0,2.0,2.0,0.2,292.5,489.02,565.34,292.5,489.02,565.34,0.2,True
+whisper-large-v3 (pseudo-gold),distilbert,4,0,4.0,4.0,0.2,194.26,291.08,371.01,194.26,291.08,371.01,0.2,True
+whisper-large-v3 (pseudo-gold),distilbert,8,0,4.0,4.0,0.2,187.12,377.79,396.89,187.12,377.79,396.89,0.2,True
+whisper-large-v3 (pseudo-gold),siebert,4,0,2.0,2.0,0.2,1586.91,2469.83,3407.9,1586.91,2469.83,3407.9,0.2,True
+whisper-large-v3 (pseudo-gold),siebert,4,0,4.0,4.0,0.2,788.15,1376.0,1703.75,788.15,1376.0,1703.75,0.2,True
+whisper-large-v3 (pseudo-gold),siebert,8,0,4.0,4.0,0.2,739.9,1261.09,1520.34,739.9,1261.09,1520.34,0.2,True
+whisper-large-v3 (pseudo-gold),tabularisai,4,0,2.0,2.0,0.2,391.33,597.04,744.48,391.33,597.04,744.48,0.2,True
+whisper-large-v3 (pseudo-gold),tabularisai,4,0,4.0,4.0,0.2,190.43,303.45,367.31,190.43,303.45,367.31,0.2,True
+whisper-large-v3 (pseudo-gold),tabularisai,8,0,4.0,4.0,0.2,197.38,478.79,574.62,197.38,478.79,574.62,0.2,True

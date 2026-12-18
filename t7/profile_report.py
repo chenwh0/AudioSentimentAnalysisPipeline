@@ -1,18 +1,15 @@
-
 import json
 import csv
 from pathlib import Path
 from collections import defaultdict
 
-
 BASE = Path("t7/profiles/results")
-OUTPUT_DIR = Path("t7/profiles")
+OUTPUT_DIR = Path("t7/")
 
 
 def generate_report(mode):
     ROOT = BASE / mode
     OUTPUT = OUTPUT_DIR / f"t7_report_{mode}.csv"
-
     results = defaultdict(dict)
 
     # Read all experiment JSON files
@@ -21,10 +18,7 @@ def generate_report(mode):
             with open(path, encoding="utf-8") as f:
                 data = json.load(f)
 
-            if data.get("mode") != (
-                "end-to-end" if mode == "end_to_end"
-                else "gold-ablation"
-            ):
+            if data.get("mode") != ("end-to-end" if mode == "end_to_end" else "gold-ablation"):
                 continue
 
             if mode == "end_to_end":
@@ -53,16 +47,10 @@ def generate_report(mode):
     for key, rates in sorted(results.items()):
 
         # Find highest target rate meeting SLO
-        passing = [
-            (rate, data)
-            for rate, data in rates.items()
-            if data.get("meets_slo") is True
-        ]
+        passing = [(rate, data) for rate, data in rates.items() if data.get("meets_slo") is True]
 
         if passing:
-            max_rate, max_data = max(
-                passing, key=lambda x: x[0]
-            )
+            max_rate, max_data = max(passing, key=lambda x: x[0])
             max_p50 = max_data.get("p50_ms")
             max_p95 = max_data.get("p95_ms")
             max_p99 = max_data.get("p99_ms")
@@ -79,9 +67,7 @@ def generate_report(mode):
             p50_020 = rate_020.get("p50_ms")
             p95_020 = rate_020.get("p95_ms")
             p99_020 = rate_020.get("p99_ms")
-            throughput_020 = rate_020.get(
-                "successful_throughput_rps"
-            )
+            throughput_020 = rate_020.get("successful_throughput_rps")
             slo_020 = rate_020.get("meets_slo")
         else:
             p50_020 = None
@@ -153,9 +139,7 @@ def generate_report(mode):
         writer.writeheader()
         writer.writerows(rows)
 
-    print(f"\n========================================")
     print(f"REPORT: {mode.upper()}")
-    print(f"========================================")
     print(f"Configurations found: {len(rows)}")
     print(f"Summary saved to: {OUTPUT}")
 
