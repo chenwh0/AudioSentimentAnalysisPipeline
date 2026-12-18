@@ -135,9 +135,8 @@ All 8 variants (4 ASR, 4 Sentiment) were downloaded from Hugging Face with pinne
 | Sentiment | `cardiffnlp` | `cardiffnlp/twitter-roberta-base-sentiment-latest` | `3216a57f2a0d...` | 954.87 | Macro-F1 = 0.5937 |
 | Sentiment | `distilbert` | `distilbert/distilbert-base-uncased-finetuned-sst-2-english` | `714eb0fa89d2...` | 1,278.59 | Macro-F1 = 0.4602 |
 | Sentiment | `tabularisai` | `tabularisai/multilingual-sentiment-analysis` | `eea032081f8d...` | 520.00 | Macro-F1 = 0.3418 |
-| Sentiment | `siebert` | `siebert/sentiment-roberta-large-english` | `74cea614e245...` | 4,072.68 | Macro-F1 = 0.3149* |
+| Sentiment | `siebert` | `siebert/sentiment-roberta-large-english` | `74cea614e245...` | 4,072.68 | Macro-F1 = 0.3149 |
 
-*\*Note: `t2/metadata.json` erroneously recorded `0.341801` for `siebert`; the true `test_slice` pseudo-gold Macro-F1 from T1 is `0.314924`.*
 
 ---
 
