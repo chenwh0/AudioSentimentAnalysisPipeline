@@ -1,0 +1,153 @@
+
+============================================================
+STAGE: asr
+VARIANT: avent-iq-whisper
+BATCH SIZE: 4
+REPLICAS: 1
+CORES PER REPLICA: 8.0
+COST: 8.0
+TARGET RATE: 0.05 RPS
+============================================================
+Submitted: 6
+
+EXPERIMENT RESULTS
+stage: asr
+variant: avent-iq-whisper
+batch_size: 4
+replicas: 1
+cores_per_replica: 8.0
+cost: 8.0
+target_rps: 0.05
+submitted: 6
+successful: 6
+failed: 0
+successful_throughput_rps: 0.05
+p50_ms: 1953.16
+p95_ms: 9904.42
+p99_ms: 11555.62
+queue_p50_ms: 100.3
+queue_p95_ms: 100.83
+inference_p50_ms: 1847.08
+inference_p95_ms: 9788.84
+network_serialization_p50_ms: 5.53
+network_serialization_p95_ms: 14.3
+accuracy_percent: None
+meets_slo: True
+
+============================================================
+STAGE: asr
+VARIANT: avent-iq-whisper
+BATCH SIZE: 4
+REPLICAS: 1
+CORES PER REPLICA: 8.0
+COST: 8.0
+TARGET RATE: 0.1 RPS
+============================================================
+Submitted: 12
+
+EXPERIMENT RESULTS
+stage: asr
+variant: avent-iq-whisper
+batch_size: 4
+replicas: 1
+cores_per_replica: 8.0
+cost: 8.0
+target_rps: 0.1
+submitted: 12
+successful: 12
+failed: 0
+successful_throughput_rps: 0.1
+p50_ms: 2123.45
+p95_ms: 7710.04
+p99_ms: 10556.49
+queue_p50_ms: 100.3
+queue_p95_ms: 668.01
+inference_p50_ms: 1932.58
+inference_p95_ms: 7601.8
+network_serialization_p50_ms: 4.79
+network_serialization_p95_ms: 7.58
+accuracy_percent: None
+meets_slo: True
+
+============================================================
+STAGE: asr
+VARIANT: avent-iq-whisper
+BATCH SIZE: 4
+REPLICAS: 1
+CORES PER REPLICA: 8.0
+COST: 8.0
+TARGET RATE: 0.15 RPS
+============================================================
+Submitted: 18
+
+EXPERIMENT RESULTS
+stage: asr
+variant: avent-iq-whisper
+batch_size: 4
+replicas: 1
+cores_per_replica: 8.0
+cost: 8.0
+target_rps: 0.15
+submitted: 18
+successful: 18
+failed: 0
+successful_throughput_rps: 0.15
+p50_ms: 1857.93
+p95_ms: 7155.85
+p99_ms: 10276.26
+queue_p50_ms: 100.3
+queue_p95_ms: 758.14
+inference_p50_ms: 1753.17
+inference_p95_ms: 5549.96
+network_serialization_p50_ms: 4.35
+network_serialization_p95_ms: 6.23
+accuracy_percent: None
+meets_slo: True
+
+============================================================
+STAGE: asr
+VARIANT: avent-iq-whisper
+BATCH SIZE: 4
+REPLICAS: 1
+CORES PER REPLICA: 8.0
+COST: 8.0
+TARGET RATE: 0.2 RPS
+============================================================
+Submitted: 24
+
+EXPERIMENT RESULTS
+stage: asr
+variant: avent-iq-whisper
+batch_size: 4
+replicas: 1
+cores_per_replica: 8.0
+cost: 8.0
+target_rps: 0.2
+submitted: 24
+successful: 24
+failed: 0
+successful_throughput_rps: 0.2
+p50_ms: 2014.76
+p95_ms: 8976.53
+p99_ms: 11042.96
+queue_p50_ms: 100.29
+queue_p95_ms: 1315.56
+inference_p50_ms: 1909.8
+inference_p95_ms: 4385.28
+network_serialization_p50_ms: 4.56
+network_serialization_p95_ms: 7.08
+accuracy_percent: None
+meets_slo: True
+
+============================================================
+T6 EXPERIMENT SUMMARY
+============================================================
+Stage: asr
+Variant: avent-iq-whisper
+Maximum tested rate meeting SLO: 0.2
+
+All rates:
+0.05 RPS | p95=9904.42 ms | throughput=0.05 | meets SLO=True
+0.1 RPS | p95=7710.04 ms | throughput=0.1 | meets SLO=True
+0.15 RPS | p95=7155.85 ms | throughput=0.15 | meets SLO=True
+0.2 RPS | p95=8976.53 ms | throughput=0.2 | meets SLO=True

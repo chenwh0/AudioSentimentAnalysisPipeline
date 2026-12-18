@@ -1,0 +1,9 @@
+{
+    "hf_revision_hash": "554ad4367e98b7c6f4d4d9756dc6bbdf345e042e",
+    "filtered_labels_size": 3426,
+    "development_slice_size": 500,
+    "test_slice_size": 1500,
+    "load_pool_size": 1426,
+    "baseline_accuracy": 0.736,
+    "baseline_macro_f1": 0.282642089093702
+}

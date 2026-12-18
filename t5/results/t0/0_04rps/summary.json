@@ -1,0 +1,22 @@
+{
+  "target_rps": 0.04,
+  "duration_seconds": 1800,
+  "submitted": 72,
+  "completed": 72,
+  "successful": 72,
+  "failed": 0,
+  "accuracy_percent": 52.78,
+  "error_rate_percent": 0.0,
+  "successful_throughput_rps": 0.04,
+  "end_to_end_latency_p50_ms": 5712.31,
+  "end_to_end_latency_p95_ms": 15139.78,
+  "end_to_end_latency_p99_ms": 32989.27,
+  "asr_latency_p50_ms": 4897.08,
+  "asr_latency_p95_ms": 14088.96,
+  "sentiment_latency_p50_ms": 738.45,
+  "sentiment_latency_p95_ms": 1481.5,
+  "pipeline_latency_p95_ms": 15139.16,
+  "dispatch_lag_p95_ms": 1.06,
+  "mean_real_time_factor": 0.893,
+  "p95_real_time_factor": 1.67
+}

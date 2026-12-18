@@ -1,0 +1,8 @@
+
+grpcio
+numpy
+pandas
+pyarrow
+python-dotenv
+protobuf
+prometheus-client

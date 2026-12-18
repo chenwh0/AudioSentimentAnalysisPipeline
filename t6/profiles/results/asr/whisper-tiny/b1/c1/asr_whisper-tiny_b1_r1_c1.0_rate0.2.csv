@@ -1,0 +1,73 @@
+sequence,audio_id,expected,prediction,confidence,correct,error,dispatch_lag_ms,queue_ms,batch_inference_ms,server_ms,grpc_latency_ms,network_serialization_ms,end_to_end_latency_ms
+0,id10282_neQO6_CUY4w_00006,Neutral," I'm halfway through Book 6, so yeah, because we do two books at a time and I",,,,0.33978698775172234,20899.916550028138,19103.14249107614,40003.07121605147,40150.87518305518,147.80396700371057,40151.22073004022
+1,id10308_vbxURBaCGr0_00001,Positive, for all the love you've shown to me and to all the members of the Harry Potter cast. Thank you for passing on.,,,,0.70279894862324,35099.11051008385,23207.01899996493,58306.14143109415,58357.213368988596,51.07193789444864,58357.92354203295
+2,id10309_XMLMvfrgdzY_00009,Neutral, like girls with artistic sensibility and you make art and I tend to,,,,0.7599720265716314,53307.88716301322,15295.147405937314,68603.04718208499,68745.34710892476,142.2999268397689,68746.11377203837
+3,id10296_tlP585mCdl0_00006,Neutral, is the guy that keeps Daniel Pierce.,,,,0.8058829698711634,63605.01978697721,13894.096844946034,77499.12902596407,77548.2286940096,49.09966804552823,77549.04125700705
+4,id10290_KacOkTDTi-g_00001,Positive, My name is Emil Harsh and I was just told that I'm gonna be given the opportunity to play Speed Racer and Larry and Andy with Chowski's new movie Speed Racer gonna be pretty special silver and Just super excited ever since I was a kid I wanted to be in a movie like this with guys like Larry and Andy who made the major,,,,0.7373050320893526,72399.77336500306,46901.86545602046,119301.65440402925,119449.51775693335,147.86335290409625,119450.26182895526
+5,id10276_YloBWJxXzMI_00003,Neutral, We literally just finished it. Like at least hold up to like about three and four.,,,,0.7424559444189072,114398.14451592974,19201.078759040684,133599.23579497263,133650.62397904694,51.38818407431245,133651.4141180087
+6,id10276_FDhJhEu0JUM_00010,Neutral, somethings of food and he's happy when he's talking about him and the reason he's happy is he's,,,,0.7199730025604367,128599.29613303393,21798.601491958834,150397.9103959864,150450.90788102243,52.99748503603041,150451.63463393692
+7,id10291_98qWWArcL3Y_00004,Positive," Well, it was like, I mean, the gags were obviously choned down a lot more, where you know, were in company of, you know, very respectable people, you know. But no, it was lovely. It was a really nice, actually, a nice change. I always liked, you know, change. Yeah, it was great. Everybody got on so well.",,,,0.7121700327843428,145399.63757898659,55401.43444691785,200801.08374892734,200851.11401695758,50.03026803024113,200851.83301393408
+8,id10293_gegIAYxfpVA_00005,Neutral, Are you going to be directing starring in any more movies or projects in the near future?,,,,0.7831859402358532,195803.058189922,19401.976010994986,215205.05289698485,215345.29200405814,140.23910707328469,215346.0826430237
+9,id10294_zIkTBKfnbso_00004,Neutral," So there's said, well, we have a ping pong tournament. I said, I mean anything with sports. So it was part of the tournament where Walter Mascoff",,,,0.27418904937803745,210296.9473209232,26702.681277063675,237000.0692679314,237050.24976888672,50.180500955320895,237050.53104099352
+10,id10276_S0j29b3KVWQ_00002,Positive, great film short term 12 with Bree Larson who I,,,,0.7898859912529588,231998.59709001612,15301.046038977802,247299.6609050315,247351.19771701284,51.53681198135018,247351.99469001964
+11,id10283_vaK4t1-WD4M_00020,Positive," Yeah, I mean, shit works on your James Cameron and dark angel like the guy he's he's worked with so he's such an amazing range of experience working with such great producers",,,,0.7064000237733126,242343.1735499762,28507.878999924287,270851.0649900418,270860.76066596434,9.695675922557712,270861.4742490463
+12,id10275_LqcUAxrtYOk_00004,Positive,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Stream removed (Deadline Exceeded)""
+	debug_error_string = ""DEADLINE_EXCEEDED:Stream removed (Deadline Exceeded)""
+>",0.7312200032174587,,,,300004.29517100565,,300005.07500604726
+13,id10286_isKyMAYUOgg_00004,Positive,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.27909199707210064,,,,300002.7817010414,,300003.0996829737
+14,id10270_8jEAjG6SegY_00011,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.9597940370440483,,,,300003.64098791033,,300004.63285599835
+15,id10294_VweNonqOdrE_00009,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.7195629877969623,,,,300003.2817670144,,300004.02781099547
+16,id10303_VCEs8oAQAiM_00004,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.2950399648398161,,,,300003.1012080144,,300003.4649990266
+17,id10300_BL7XmN8w_UY_00009,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.7526739500463009,,,,300003.76601004973,,300004.5640070457
+18,id10287_bP0bKbQQlzc_00004,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Stream removed (Deadline Exceeded)""
+	debug_error_string = ""DEADLINE_EXCEEDED:Stream removed (Deadline Exceeded)""
+>",0.7724669994786382,,,,300003.27654602006,,300004.081403953
+19,id10285_bd0jqkNxNdU_00002,Positive,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.24666194804012775,,,,300003.03580309264,,300003.3256779425
+20,id10304_CaR6c7RO7Dc_00001,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.8294039871543646,,,,300003.36028204765,,300004.219942959
+21,id10308_XQWpVt5n3Ic_00009,Positive,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.7020999910309911,,,,300003.36432200857,,300004.09993494395
+22,id10309_0cYFdtyWVds_00002,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Stream removed (Deadline Exceeded)""
+	debug_error_string = ""DEADLINE_EXCEEDED:Stream removed (Deadline Exceeded)""
+>",0.8316469611600041,,,,300003.298373078,,300004.1633929359
+23,id10308_rgpPBT4yQcg_00001,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.7877110037952662,,,,300003.11507994775,,300003.93409398384

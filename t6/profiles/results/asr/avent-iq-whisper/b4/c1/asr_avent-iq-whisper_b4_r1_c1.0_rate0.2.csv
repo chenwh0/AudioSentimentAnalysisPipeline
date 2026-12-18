@@ -1,0 +1,37 @@
+sequence,audio_id,expected,prediction,confidence,correct,error,dispatch_lag_ms,queue_ms,batch_inference_ms,server_ms,grpc_latency_ms,network_serialization_ms,end_to_end_latency_ms
+0,id10282_neQO6_CUY4w_00006,Neutral, Mae'n gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r gweithio'r,,,,0.36042602732777596,100.27139994781464,60533.245219965465,60633.535865927115,60644.0177699551,10.481904027983546,60644.38529999461
+1,id10308_vbxURBaCGr0_00001,Positive," for all the love you've shown to me and to all the members of the Harry Potter cast. And yeah, thank you for passing",,,,0.7985350675880909,55613.35975199472,69148.34904391319,124761.72698801383,124791.59086500295,29.863876989111304,124792.39431105088
+2,id10309_XMLMvfrgdzY_00009,Neutral, like girls with artistic sensibility and you make art and I tend to,,,,0.7704830495640635,50610.50106503535,69148.34904391319,119758.9122139616,119793.13831101172,34.22609705012292,119793.91381400637
+3,id10296_tlP585mCdl0_00006,Neutral, Is the guy that keeps Daniel Pierce?,,,,0.7351110689342022,45615.00231700484,69148.34904391319,114763.4634260321,114792.27690992411,28.813483892008662,114793.01804106217
+4,id10290_KacOkTDTi-g_00001,Positive, My name is Mille Hirsch and I was just told that I'm going to be given the opportunity to play speed racer and Larry and Andy Wachowski's new movie Speed Racer. I'm going to be produced by Joel Silver and just super excited ever since I was a kid I wanted to be in a movie. Like this with guys like Larry and Andy who made the Matrix,,,,0.7443600334227085,40613.633907050826,69148.34904391319,109762.13230704889,109792.72810800467,30.59580095577985,109793.4777380433
+5,id10276_YloBWJxXzMI_00003,Neutral, We literally just finished it. Like at least least hold up to like about three or four,,,,0.7500050123780966,104764.71889100503,71894.43620399106,176659.17054691818,176687.0478000492,27.87725313100964,176687.8204200184
+6,id10276_FDhJhEu0JUM_00010,Neutral, something of food and he's happy when he's talking about him and the reason he's happy is he's,,,,0.7719880668446422,99785.78486910556,71894.43620399106,171680.28640502598,171688.6138379341,8.327432908117771,171689.3922740128
+7,id10291_98qWWArcL3Y_00004,Positive, Mae'n gwaith i'n gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith i'r gwaith,,,,0.869987066835165,94762.55633903202,71894.43620399106,166657.08511101548,166687.62132094707,30.536209931597114,166688.49691504147
+8,id10293_gegIAYxfpVA_00005,Neutral," Why are you going to be directing, starring in any more movies or projects in the near future?",,,,0.9140800684690475,89763.84114706889,71894.43620399106,161658.39433204383,161688.03568091244,29.641348868608475,161688.95518104546
+9,id10294_zIkTBKfnbso_00004,Neutral," So they said, well, we have a ping pong tournament. I said, I mean, anything with sports. So it was part of the tournament where Walter",,,,0.7314200047403574,156656.9574919995,58799.17952010874,215456.15571399685,215486.3565900596,30.200876062735915,215487.09407402202
+10,id10276_S0j29b3KVWQ_00002,Positive, great film short term 12 with Bree Larson who I,,,,0.7277840049937367,151658.53312599938,58799.17952010874,210457.7687990386,210485.787068028,28.018268989399076,210486.54616205022
+11,id10283_vaK4t1-WD4M_00020,Positive," Yeah, let me check works under James Cameron and dark angel like the guy he's he's worked with so he's such an amazing range of experience working with such great producers",,,,0.7715640822425485,146656.95156389847,58799.17952010874,205456.2051409157,205486.9145109551,30.70937003940344,205487.69141105004
+12,id10275_LqcUAxrtYOk_00004,Positive," and the adults can both watch at the same time and both find something that interests them and something that they can relate to. It reminds me of the old days when they used to have the Walt Disney on Sunday night, the Disney movies on",,,,0.7782690227031708,141656.51626698673,58799.17952010874,200455.78697498422,200487.24325199146,31.456277007237077,200488.02600300405
+13,id10286_isKyMAYUOgg_00004,Positive," I had to meet with Ben, but yeah, it was really great.",,,,0.323888030834496,195457.4490119703,54594.804298947565,250052.26394499186,250082.49906997662,30.235124984756112,250082.8271980863
+14,id10270_8jEAjG6SegY_00011,Neutral," Because I can tease myself, I can play with my mind.",,,,0.6731600733473897,190455.69614192937,54594.804298947565,245050.5622579949,245083.07760895696,32.51535096205771,245083.756956039
+15,id10294_VweNonqOdrE_00009,Neutral, characters who have the extreme right guy in America Ronald Reagan.,,,,0.8381489897146821,185454.64030490257,54594.804298947565,240049.52557000797,240082.4047330534,32.879163045436144,240083.24806508608
+16,id10303_VCEs8oAQAiM_00004,Neutral, They got an Emmy for it.,,,,0.7863499922677875,180457.62993395329,54594.804298947565,235052.53314506263,235081.21448603924,28.68134097661823,235082.00730499811
+17,id10300_BL7XmN8w_UY_00009,Neutral, And bless his heart. He just...,,,,0.7081490475684404,185284.06000393443,60268.42935802415,245552.50124598388,290350.9557619691,44798.45451598521,290351.66928800754
+18,id10287_bP0bKbQQlzc_00004,Neutral," because I have to watch so many shows for voting. But I did watch a few of these shows and liked it very much. But I had no idea that it was what it is to people, which is a stomping",,,,0.7608130108565092,185278.94109894987,60268.42935802415,245547.42596799042,285349.0116670728,39801.58569908235,285349.77950307075
+19,id10285_bd0jqkNxNdU_00002,Positive," And that episode sort of surpassed, I think, what television can do or has done, you know, sort of set a standard that I certainly cannot take so credibly for.",,,,0.8171959780156612,185252.98623694107,60268.42935802415,245521.5240890393,280350.3934980836,34828.86940904427,280351.21691809036
+20,id10304_CaR6c7RO7Dc_00001,Neutral," sex advice, you know, avoid it, but you know that ain't gonna happen.",,,,0.8194950642064214,185253.39228392113,60268.42935802415,245521.90738997888,275349.8893189244,29827.98192894552,275350.71442706976
+21,id10308_XQWpVt5n3Ic_00009,Positive,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.8983879815787077,,,,300004.5643170597,,300005.5031820666
+22,id10309_0cYFdtyWVds_00002,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Stream removed (Deadline Exceeded)""
+	debug_error_string = ""DEADLINE_EXCEEDED:Stream removed (Deadline Exceeded)""
+>",0.8458390366286039,,,,300003.8081849925,,300004.6789679909
+23,id10308_rgpPBT4yQcg_00001,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",1.3754679821431637,,,,300003.7367620971,,300005.1360310754

@@ -1,0 +1,53 @@
+{
+  "title": "T4 Model Pipeline",
+  "uid": "t4-pipeline",
+  "schemaVersion": 39,
+  "panels": [
+    {
+      "id": 1,
+      "title": "Latency p50 / p95 / p99 (seconds)",
+      "type": "timeseries",
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [
+        {"expr": "histogram_quantile(0.50, sum by (le,stage) (rate(model_request_latency_seconds_bucket[5m])))", "legendFormat": "{{stage}} p50"},
+        {"expr": "histogram_quantile(0.95, sum by (le,stage) (rate(model_request_latency_seconds_bucket[5m])))", "legendFormat": "{{stage}} p95"},
+        {"expr": "histogram_quantile(0.99, sum by (le,stage) (rate(model_request_latency_seconds_bucket[5m])))", "legendFormat": "{{stage}} p99"}
+      ],
+      "gridPos": {"h": 8, "w": 12, "x": 0, "y": 0}
+    },
+    {
+      "id": 2,
+      "title": "Throughput (requests/sec)",
+      "type": "timeseries",
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"expr": "sum by (stage) (rate(model_requests_total[1m]))", "legendFormat": "{{stage}}"}],
+      "gridPos": {"h": 8, "w": 12, "x": 12, "y": 0}
+    },
+    {
+      "id": 3,
+      "title": "Queue Length",
+      "type": "timeseries",
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"expr": "model_queue_length", "legendFormat": "{{stage}}"}],
+      "gridPos": {"h": 8, "w": 8, "x": 0, "y": 8}
+    },
+    {
+      "id": 4,
+      "title": "CPU Usage (cores)",
+      "type": "timeseries",
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"expr": "sum by (container) (rate(container_cpu_usage_seconds_total{namespace=\"default\",container=~\"asr|sentiment\"}[5m]))", "legendFormat": "{{container}}"}],
+      "gridPos": {"h": 8, "w": 8, "x": 8, "y": 8}
+    },
+    {
+      "id": 5,
+      "title": "Assertion Pass Rate (%)",
+      "type": "timeseries",
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"expr": "100 * sum by (stage) (rate(model_assertions_total{result=\"pass\"}[5m])) / clamp_min(sum by (stage) (rate(model_assertions_total[5m])), 1e-9)", "legendFormat": "{{stage}}"}],
+      "gridPos": {"h": 8, "w": 8, "x": 16, "y": 8}
+    }
+  ],
+  "time": {"from": "now-1h", "to": "now"},
+  "refresh": "10s"
+}

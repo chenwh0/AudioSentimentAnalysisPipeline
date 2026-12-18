@@ -1,0 +1,153 @@
+
+============================================================
+STAGE: sentiment
+VARIANT: tabularisai
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 4.0
+COST: 4.0
+TARGET RATE: 0.05 RPS
+============================================================
+Submitted: 6
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: tabularisai
+batch_size: 1
+replicas: 1
+cores_per_replica: 4.0
+cost: 4.0
+target_rps: 0.05
+submitted: 6
+successful: 6
+failed: 0
+successful_throughput_rps: 0.05
+p50_ms: 81.42
+p95_ms: 442.3
+p99_ms: 486.1
+queue_p50_ms: 0.11
+queue_p95_ms: 0.2
+inference_p50_ms: 76.18
+inference_p95_ms: 433.66
+network_serialization_p50_ms: 5.71
+network_serialization_p95_ms: 9.41
+accuracy_percent: 50.0
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: tabularisai
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 4.0
+COST: 4.0
+TARGET RATE: 0.1 RPS
+============================================================
+Submitted: 12
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: tabularisai
+batch_size: 1
+replicas: 1
+cores_per_replica: 4.0
+cost: 4.0
+target_rps: 0.1
+submitted: 12
+successful: 12
+failed: 0
+successful_throughput_rps: 0.1
+p50_ms: 98.07
+p95_ms: 346.15
+p99_ms: 389.98
+queue_p50_ms: 0.12
+queue_p95_ms: 1.21
+inference_p50_ms: 92.5
+inference_p95_ms: 336.92
+network_serialization_p50_ms: 5.83
+network_serialization_p95_ms: 8.35
+accuracy_percent: 66.67
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: tabularisai
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 4.0
+COST: 4.0
+TARGET RATE: 0.15 RPS
+============================================================
+Submitted: 18
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: tabularisai
+batch_size: 1
+replicas: 1
+cores_per_replica: 4.0
+cost: 4.0
+target_rps: 0.15
+submitted: 18
+successful: 18
+failed: 0
+successful_throughput_rps: 0.15
+p50_ms: 78.22
+p95_ms: 255.25
+p99_ms: 394.39
+queue_p50_ms: 0.13
+queue_p95_ms: 0.17
+inference_p50_ms: 73.59
+inference_p95_ms: 248.5
+network_serialization_p50_ms: 5.4
+network_serialization_p95_ms: 7.42
+accuracy_percent: 44.44
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: tabularisai
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 4.0
+COST: 4.0
+TARGET RATE: 0.2 RPS
+============================================================
+Submitted: 24
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: tabularisai
+batch_size: 1
+replicas: 1
+cores_per_replica: 4.0
+cost: 4.0
+target_rps: 0.2
+submitted: 24
+successful: 24
+failed: 0
+successful_throughput_rps: 0.2
+p50_ms: 191.27
+p95_ms: 301.56
+p99_ms: 385.46
+queue_p50_ms: 0.13
+queue_p95_ms: 0.18
+inference_p50_ms: 185.29
+inference_p95_ms: 295.8
+network_serialization_p50_ms: 5.17
+network_serialization_p95_ms: 6.63
+accuracy_percent: 41.67
+meets_slo: True
+
+============================================================
+T6 EXPERIMENT SUMMARY
+============================================================
+Stage: sentiment
+Variant: tabularisai
+Maximum tested rate meeting SLO: 0.2
+
+All rates:
+0.05 RPS | p95=442.3 ms | throughput=0.05 | meets SLO=True
+0.1 RPS | p95=346.15 ms | throughput=0.1 | meets SLO=True
+0.15 RPS | p95=255.25 ms | throughput=0.15 | meets SLO=True
+0.2 RPS | p95=301.56 ms | throughput=0.2 | meets SLO=True

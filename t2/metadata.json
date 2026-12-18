@@ -1,0 +1,66 @@
+{
+    "s2t-small-librispeech": {
+        "name": "s2t-small-librispeech",
+        "source": "facebook/s2t-small-librispeech-asr",
+        "version": "256e91a603c013ae09aa1e4c09cfc3f8acdf8d19",
+        "size_MB_on_disk": 348.96,
+        "downloaded_at": "2026-12-10T15:48:25.977482+00:00",
+        "offline_accuracy": 0.679233144621719
+    },
+    "avent-iq-whisper": {
+        "name": "avent-iq-whisper",
+        "source": "AventIQ-AI/whisper-audio-to-text",
+        "version": "8d9feea90b485a705473d4388250d0e5bf6663f6",
+        "size_MB_on_disk": 140.31,
+        "downloaded_at": "2026-12-10T15:48:28.976855+00:00",
+        "offline_accuracy": 0.20959855892949047
+    },
+    "whisper-tiny": {
+        "name": "whisper-tiny",
+        "source": "openai/whisper-tiny",
+        "version": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+        "size_MB_on_disk": 580.65,
+        "downloaded_at": "2026-12-10T15:48:31.281048+00:00",
+        "offline_accuracy": 0.2618630983015955
+    },
+    "whisper-tiny-onnx": {
+        "name": "whisper-tiny-onnx",
+        "source": "onnx-community/whisper-tiny.en",
+        "version": "794207fec2761281fe63a23a94b7e9f53a4efbc1",
+        "size_MB_on_disk": 1350.15,
+        "downloaded_at": "2026-12-10T15:48:36.602941+00:00",
+        "offline_accuracy": 0.14155944415851776
+    },
+    "cardiffnlp": {
+        "name": "cardiffnlp",
+        "source": "cardiffnlp/twitter-roberta-base-sentiment-latest",
+        "version": "3216a57f2a0d9c45a2e6c20157c20c49fb4bf9c7",
+        "size_MB_on_disk": 954.87,
+        "downloaded_at": "2026-12-10T15:48:40.343271+00:00",
+        "offline_accuracy": 0.593729
+    },
+    "tabularisai": {
+        "name": "tabularisai",
+        "source": "tabularisai/multilingual-sentiment-analysis",
+        "version": "eea032081f8d247b4303ef3565e7cec1b6f201c9",
+        "size_MB_on_disk": 520.0,
+        "downloaded_at": "2026-12-10T15:48:43.201278+00:00",
+        "offline_accuracy": 0.341801
+    },
+    "siebert": {
+        "name": "siebert",
+        "source": "siebert/sentiment-roberta-large-english",
+        "version": "74cea614e245b0832c770ec9aa51bd58df965b9c",
+        "size_MB_on_disk": 4072.68,
+        "downloaded_at": "2026-12-10T15:48:55.689806+00:00",
+        "offline_accuracy": 0.314924
+    },
+    "distilbert": {
+        "name": "distilbert",
+        "source": "distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+        "version": "714eb0fa89d2f80546fda750413ed43d93601a13",
+        "size_MB_on_disk": 1278.59,
+        "downloaded_at": "2026-12-10T15:48:59.813972+00:00",
+        "offline_accuracy": 0.460218
+    }
+}

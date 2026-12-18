@@ -1,0 +1,9 @@
+{
+  "pool": "load_pool/load_pool_ordered.parquet",
+  "seed": 8001,
+  "ordering": "deterministic parquet row order",
+  "target_rps": 0.12,
+  "duration_seconds": 1800,
+  "workers": 4,
+  "timeout_seconds": 300
+}

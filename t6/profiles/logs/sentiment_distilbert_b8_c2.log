@@ -1,0 +1,153 @@
+
+============================================================
+STAGE: sentiment
+VARIANT: distilbert
+BATCH SIZE: 8
+REPLICAS: 1
+CORES PER REPLICA: 2.0
+COST: 2.0
+TARGET RATE: 0.05 RPS
+============================================================
+Submitted: 6
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: distilbert
+batch_size: 8
+replicas: 1
+cores_per_replica: 2.0
+cost: 2.0
+target_rps: 0.05
+submitted: 6
+successful: 6
+failed: 0
+successful_throughput_rps: 0.05
+p50_ms: 309.69
+p95_ms: 788.4
+p99_ms: 889.27
+queue_p50_ms: 100.31
+queue_p95_ms: 100.36
+inference_p50_ms: 202.8
+inference_p95_ms: 681.5
+network_serialization_p50_ms: 5.68
+network_serialization_p95_ms: 9.36
+accuracy_percent: 0.0
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: distilbert
+BATCH SIZE: 8
+REPLICAS: 1
+CORES PER REPLICA: 2.0
+COST: 2.0
+TARGET RATE: 0.1 RPS
+============================================================
+Submitted: 12
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: distilbert
+batch_size: 8
+replicas: 1
+cores_per_replica: 2.0
+cost: 2.0
+target_rps: 0.1
+submitted: 12
+successful: 12
+failed: 0
+successful_throughput_rps: 0.1
+p50_ms: 291.34
+p95_ms: 826.47
+p99_ms: 961.57
+queue_p50_ms: 100.27
+queue_p95_ms: 100.33
+inference_p50_ms: 185.45
+inference_p95_ms: 719.86
+network_serialization_p50_ms: 5.73
+network_serialization_p95_ms: 7.82
+accuracy_percent: 41.67
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: distilbert
+BATCH SIZE: 8
+REPLICAS: 1
+CORES PER REPLICA: 2.0
+COST: 2.0
+TARGET RATE: 0.15 RPS
+============================================================
+Submitted: 18
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: distilbert
+batch_size: 8
+replicas: 1
+cores_per_replica: 2.0
+cost: 2.0
+target_rps: 0.15
+submitted: 18
+successful: 18
+failed: 0
+successful_throughput_rps: 0.15
+p50_ms: 329.79
+p95_ms: 627.06
+p99_ms: 795.99
+queue_p50_ms: 100.25
+queue_p95_ms: 100.29
+inference_p50_ms: 221.92
+inference_p95_ms: 520.7
+network_serialization_p50_ms: 5.75
+network_serialization_p95_ms: 93.41
+accuracy_percent: 55.56
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: distilbert
+BATCH SIZE: 8
+REPLICAS: 1
+CORES PER REPLICA: 2.0
+COST: 2.0
+TARGET RATE: 0.2 RPS
+============================================================
+Submitted: 24
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: distilbert
+batch_size: 8
+replicas: 1
+cores_per_replica: 2.0
+cost: 2.0
+target_rps: 0.2
+submitted: 24
+successful: 24
+failed: 0
+successful_throughput_rps: 0.2
+p50_ms: 384.25
+p95_ms: 570.15
+p99_ms: 897.46
+queue_p50_ms: 100.26
+queue_p95_ms: 100.48
+inference_p50_ms: 277.86
+inference_p95_ms: 463.7
+network_serialization_p50_ms: 5.02
+network_serialization_p95_ms: 6.78
+accuracy_percent: 50.0
+meets_slo: True
+
+============================================================
+T6 EXPERIMENT SUMMARY
+============================================================
+Stage: sentiment
+Variant: distilbert
+Maximum tested rate meeting SLO: 0.2
+
+All rates:
+0.05 RPS | p95=788.4 ms | throughput=0.05 | meets SLO=True
+0.1 RPS | p95=826.47 ms | throughput=0.1 | meets SLO=True
+0.15 RPS | p95=627.06 ms | throughput=0.15 | meets SLO=True
+0.2 RPS | p95=570.15 ms | throughput=0.2 | meets SLO=True

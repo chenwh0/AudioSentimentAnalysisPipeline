@@ -1,0 +1,43 @@
+sequence,audio_id,expected,prediction,confidence,correct,error,dispatch_lag_ms,queue_ms,batch_inference_ms,server_ms,grpc_latency_ms,network_serialization_ms,end_to_end_latency_ms
+0,id10282_neQO6_CUY4w_00006,Neutral," I'm halfway through book six, so yeah, because we do two books at a time and I",,,,0.3764029825106263,0.16595900524407625,22038.480452029034,22038.662429898977,22050.427037058398,11.764607159420848,22050.80990702845
+1,id10308_vbxURBaCGr0_00001,Positive, for all the love you've shown to me and to all the members of the Harry Potter cast and yeah thank you for passing on,,,,0.7934243185445666,15321.466102963313,29504.10629704129,44825.58952702675,44887.17710704077,61.587580014020205,44887.977288337424
+2,id10309_XMLMvfrgdzY_00009,Neutral, like girls with artistic sensibility and you make art and I tend to,,,,0.7642676355317235,38133.91267799307,17085.022553917952,55218.94759789575,55305.315293953754,86.3676960580051,55306.08567560557
+3,id10296_tlP585mCdl0_00006,Neutral, is the guy that keeps Daniel Pierce.,,,,0.7320429431274533,48615.04179693293,10699.261266971007,59314.315679017454,59340.11792007368,25.802241056226194,59340.856560040265
+4,id10290_KacOkTDTi-g_00001,Positive, My name is Emile Harsh and I was just told that I'm gonna be given the opportunity to play Speed Racer and Larry and Andy with Child Skis new movie Speed Racer gonna be pretty special silver and Just super excited ever since I was a kid I wanted to be in a movie Like this with guys like Larry and Andy who made the Matrix,,,,0.3222503000870347,52614.304543007165,70122.21771397162,122736.53425590601,122795.22194107994,58.68768517393619,122795.55698134936
+5,id10276_YloBWJxXzMI_00003,Neutral, We literally just finished it like at least least hold up to like about three or four,,,,0.6735356291756034,116036.73167002853,20482.8689689748,136519.6118070744,136610.65171193331,91.039904858917,136611.33153864648
+6,id10276_FDhJhEu0JUM_00010,Neutral, something's afoot and he's happy when he's talking about him and the reason he's happy is he's,,,,0.7640939438715577,129918.83152793162,25380.564493010752,155299.40929601435,155326.78857806604,27.379282051697373,155327.55954901222
+7,id10291_98qWWArcL3Y_00004,Positive," It was really nice actually, a nice change. I always liked change. Yeah, it was great. Everybody got on so much.",,,,0.809222343377769,148603.6317870021,32834.88772599958,181438.5342230089,181492.6575300051,54.12330699618906,181493.4728863882
+8,id10293_gegIAYxfpVA_00005,Neutral," Are you going to be directing, starring in any more movies or projects in the near future?",,,,0.3264605766162276,174735.77072797343,26189.67677501496,200925.45916803647,201016.64274802897,91.18357999250293,201016.9760385761
+9,id10294_zIkTBKfnbso_00004,Neutral," So they said, well, we have a ping pong tournament. I said, I mean anything with sports. So it was part of the tournament where Walter Mat",,,,0.7833390263840556,194329.90870601498,34572.6847689366,228902.60646794923,228921.80043191183,19.193963962607086,228922.59059101343
+10,id10276_S0j29b3KVWQ_00002,Positive, great film short term 12 with Brie Larson who I,,,,0.782133312895894,222202.34763098415,13705.042043002322,235907.40174998064,235961.16729802452,53.76554804388434,235961.95592032745
+11,id10283_vaK4t1-WD4M_00020,Positive," Yeah, I mean chick works under James Cameron on Dark Angel like the guy he's he's worked with so he's such an amazing Ranger experience working with such great producers",,,,0.2885636640712619,229205.2488779882,36928.951889043674,266134.2127909884,266224.9344449956,90.72165400721133,266225.23046459537
+12,id10275_LqcUAxrtYOk_00004,Positive,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Stream removed (Deadline Exceeded)""
+	debug_error_string = ""DEADLINE_EXCEEDED:Stream removed (Deadline Exceeded)""
+>",0.28551893774420023,,,,300004.01956308633,,300004.35176002793
+13,id10286_isKyMAYUOgg_00004,Positive,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.7684773299843073,,,,300002.8138620546,,300003.61937237903
+14,id10270_8jEAjG6SegY_00011,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.7877625757828355,,,,300002.6824560482,,300003.494796576
+15,id10294_VweNonqOdrE_00009,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.7261399878188968,,,,300003.1815279508,,300003.93216102384
+16,id10303_VCEs8oAQAiM_00004,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.8418223587796092,,,,300002.53168994095,,300003.39795835316
+17,id10300_BL7XmN8w_UY_00009,Neutral,,,,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>",0.8432966424152255,,,,300002.6352169225,,300003.5027206177

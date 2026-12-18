@@ -1,0 +1,73 @@
+{
+    "sentiment_model": "cardiffnlp",
+    "asr_variant": "whisper-tiny",
+    "run_name": "rate_1_n_10_20261211_231807",
+    "timestamp_utc": "2026-12-11T23:23:16.135683+00:00",
+    "dataset": "DynamicSuperb/Sentiment_Analysis_SLUE-VoxCeleb",
+    "dataset_revision": "554ad4367e98b7c6f4d4d9756dc6bbdf345e042e",
+    "seed": 8001,
+    "trace_file": "/home/cc/t2/load_pool/load_pool_ordered.parquet",
+    "pool_size": 1426,
+    "requests": 10,
+    "offered_rate_rps": 1.0,
+    "workers": 64,
+    "successful": 0,
+    "failed": 10,
+    "wall_time_seconds": 309.01161696901545,
+    "achieved_throughput_rps": 0.0,
+    "accuracy": null,
+    "assertion_pass_rate_percent": 0.0,
+    "assertion_counts": {
+        "A1_pass": 0,
+        "A2_pass": 0,
+        "A3_pass": 0,
+        "all_pass": 0,
+        "all_fail": 10
+    },
+    "real_time_factor": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+    },
+    "confidence_threshold": 0.6,
+    "p50_end_to_end_latency_ms": 300008.4251280059,
+    "p95_end_to_end_latency_ms": 300018.3147398522,
+    "p99_end_to_end_latency_ms": 300023.13061357476,
+    "end_to_end_latency_seconds": {
+        "p50": 300.0084251280059,
+        "p95": 300.0183147398522,
+        "p99": 300.0231306135748
+    },
+    "dispatch_to_completion_seconds": {
+        "p50": 300.00563825748395,
+        "p95": 300.0167366863403,
+        "p99": 300.02134615406277
+    },
+    "client_dispatch_delay_seconds": {
+        "p50": 0.0016619300149613991,
+        "p95": 0.003733280011510942,
+        "p99": 0.003793061620381195
+    },
+    "asr_latency_seconds": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+    },
+    "sentiment_latency_seconds": {
+        "p50": null,
+        "p95": null,
+        "p99": null
+    },
+    "slo_ms": null,
+    "slo_attainment_percent": null,
+    "asr_replicas": 1,
+    "sentiment_replicas": 1,
+    "asr_cpus_per_replica": 1,
+    "sentiment_cpus_per_replica": 1,
+    "allocated_cpu_cores": 2,
+    "core_seconds": 618.0232339380309,
+    "batch_size": 8,
+    "batch_timeout_ms": 100,
+    "load_generation": "open-loop",
+    "caching": false
+}

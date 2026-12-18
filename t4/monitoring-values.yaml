@@ -1,0 +1,13 @@
+prometheus:
+  prometheusSpec:
+    additionalScrapeConfigs:
+      - name: additional-scrape-configs
+        key: prometheus-additional.yaml
+
+grafana:
+  sidecar:
+    dashboards:
+      enabled: true
+      label: grafana_dashboard
+      labelValue: "1"
+      searchNamespace: ALL

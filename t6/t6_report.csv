@@ -1,0 +1,97 @@
+Stage,Variant,Batch,Replicas,Cores/replica,Cost,p50 (ms),p95 (ms),p99 (ms),Max throughput meeting SLO (RPS),Accuracy (%),Notes
+asr,avent-iq-whisper,1,1,1.0,1.0,,,,,N/A,No tested rate met the SLO.
+asr,avent-iq-whisper,1,1,2.0,2.0,40574.63,45397.81,45400.01,0.15,N/A,Queueing p95: 38723.82 ms; Inference p95: 15688.0 ms; Network/serialization p95: 48.34 ms; Dominant component: Queueing
+asr,avent-iq-whisper,1,1,4.0,4.0,3453.02,10329.82,12085.39,0.2,N/A,Queueing p95: 5322.85 ms; Inference p95: 5816.98 ms; Network/serialization p95: 8.44 ms; Dominant component: Inference
+asr,avent-iq-whisper,1,1,8.0,8.0,1919.78,7408.62,10235.91,0.2,N/A,Queueing p95: 2466.73 ms; Inference p95: 4424.61 ms; Network/serialization p95: 7.42 ms; Dominant component: Inference
+asr,avent-iq-whisper,4,1,1.0,1.0,,,,,N/A,No tested rate met the SLO.
+asr,avent-iq-whisper,4,1,2.0,2.0,19321.03,31535.59,31893.12,0.1,N/A,Queueing p95: 15150.8 ms; Inference p95: 23424.2 ms; Network/serialization p95: 17.1 ms; Dominant component: Inference
+asr,avent-iq-whisper,4,1,4.0,4.0,3585.69,12088.8,13337.06,0.2,N/A,Queueing p95: 3496.81 ms; Inference p95: 5954.91 ms; Network/serialization p95: 7.52 ms; Dominant component: Inference
+asr,avent-iq-whisper,4,1,8.0,8.0,2014.76,8976.53,11042.96,0.2,N/A,Queueing p95: 1315.56 ms; Inference p95: 4385.28 ms; Network/serialization p95: 7.08 ms; Dominant component: Inference
+asr,avent-iq-whisper,8,1,1.0,1.0,,,,,N/A,No tested rate met the SLO.
+asr,avent-iq-whisper,8,1,2.0,2.0,20458.37,32241.7,32329.88,0.1,N/A,Queueing p95: 15050.59 ms; Inference p95: 23457.57 ms; Network/serialization p95: 21.15 ms; Dominant component: Inference
+asr,avent-iq-whisper,8,1,4.0,4.0,3642.85,12211.85,13800.15,0.2,N/A,Queueing p95: 4002.81 ms; Inference p95: 6251.93 ms; Network/serialization p95: 6.82 ms; Dominant component: Inference
+asr,avent-iq-whisper,8,1,8.0,8.0,2009.22,9294.22,11229.1,0.2,N/A,Queueing p95: 1446.08 ms; Inference p95: 4401.49 ms; Network/serialization p95: 6.73 ms; Dominant component: Inference
+asr,s2t-small-librispeech,1,1,1.0,1.0,31520.46,38265.72,40276.2,0.2,N/A,Queueing p95: 33251.37 ms; Inference p95: 12354.54 ms; Network/serialization p95: 58.12 ms; Dominant component: Queueing
+asr,s2t-small-librispeech,1,1,2.0,2.0,1523.0,6969.92,10446.07,0.2,N/A,Queueing p95: 2087.92 ms; Inference p95: 3978.83 ms; Network/serialization p95: 20.12 ms; Dominant component: Inference
+asr,s2t-small-librispeech,1,1,4.0,4.0,1039.88,3952.33,7288.61,0.2,N/A,Queueing p95: 0.17 ms; Inference p95: 3051.42 ms; Network/serialization p95: 6.3 ms; Dominant component: Inference
+asr,s2t-small-librispeech,1,1,8.0,8.0,1063.23,3591.7,7025.48,0.2,N/A,Queueing p95: 0.21 ms; Inference p95: 2864.88 ms; Network/serialization p95: 5.55 ms; Dominant component: Inference
+asr,s2t-small-librispeech,4,1,1.0,1.0,35360.22,53047.24,57447.52,0.1,N/A,Queueing p95: 33127.11 ms; Inference p95: 41581.98 ms; Network/serialization p95: 34.26 ms; Dominant component: Inference
+asr,s2t-small-librispeech,4,1,2.0,2.0,1569.76,7973.47,10787.77,0.2,N/A,Queueing p95: 1314.21 ms; Inference p95: 4065.5 ms; Network/serialization p95: 7.49 ms; Dominant component: Inference
+asr,s2t-small-librispeech,4,1,4.0,4.0,1164.7,4025.73,7371.76,0.2,N/A,Queueing p95: 100.35 ms; Inference p95: 2972.5 ms; Network/serialization p95: 7.0 ms; Dominant component: Inference
+asr,s2t-small-librispeech,4,1,8.0,8.0,1153.62,3754.27,7077.41,0.2,N/A,Queueing p95: 100.4 ms; Inference p95: 2952.34 ms; Network/serialization p95: 6.29 ms; Dominant component: Inference
+asr,s2t-small-librispeech,8,1,1.0,1.0,34383.31,52196.93,56596.71,0.1,N/A,Queueing p95: 32256.02 ms; Inference p95: 41715.69 ms; Network/serialization p95: 44.92 ms; Dominant component: Inference
+asr,s2t-small-librispeech,8,1,2.0,2.0,1570.15,7357.33,10084.63,0.2,N/A,Queueing p95: 714.51 ms; Inference p95: 3979.11 ms; Network/serialization p95: 6.98 ms; Dominant component: Inference
+asr,s2t-small-librispeech,8,1,4.0,4.0,1153.86,3936.9,7203.26,0.2,N/A,Queueing p95: 100.37 ms; Inference p95: 3066.92 ms; Network/serialization p95: 5.57 ms; Dominant component: Inference
+asr,s2t-small-librispeech,8,1,8.0,8.0,1113.27,3812.13,7140.29,0.2,N/A,Queueing p95: 100.34 ms; Inference p95: 2890.15 ms; Network/serialization p95: 6.27 ms; Dominant component: Inference
+asr,whisper-tiny,1,1,1.0,1.0,26426.14,52050.16,52469.46,0.05,N/A,Queueing p95: 24724.36 ms; Inference p95: 43924.56 ms; Network/serialization p95: 250.4 ms; Dominant component: Inference
+asr,whisper-tiny,1,1,2.0,2.0,15420.77,22217.7,22256.68,0.1,N/A,Queueing p95: 12146.15 ms; Inference p95: 17655.56 ms; Network/serialization p95: 74.24 ms; Dominant component: Inference
+asr,whisper-tiny,1,1,4.0,4.0,5954.67,8662.87,8888.65,0.2,N/A,Queueing p95: 3611.13 ms; Inference p95: 7809.9 ms; Network/serialization p95: 55.12 ms; Dominant component: Inference
+asr,whisper-tiny,1,1,8.0,8.0,1501.8,3608.45,3819.49,0.2,N/A,Queueing p95: 0.16 ms; Inference p95: 3602.34 ms; Network/serialization p95: 6.49 ms; Dominant component: Inference
+asr,whisper-tiny,4,1,1.0,1.0,20603.37,35432.56,36253.05,0.05,N/A,Queueing p95: 12679.07 ms; Inference p95: 32598.56 ms; Network/serialization p95: 140.23 ms; Dominant component: Inference
+asr,whisper-tiny,4,1,2.0,2.0,34377.2,49805.07,52211.72,0.15,N/A,Queueing p95: 25270.71 ms; Inference p95: 31598.63 ms; Network/serialization p95: 97.52 ms; Dominant component: Inference
+asr,whisper-tiny,4,1,4.0,4.0,6440.41,11106.22,13143.28,0.2,N/A,Queueing p95: 4828.99 ms; Inference p95: 8129.88 ms; Network/serialization p95: 82.31 ms; Dominant component: Inference
+asr,whisper-tiny,4,1,8.0,8.0,1557.13,3109.03,3590.16,0.2,N/A,Queueing p95: 100.33 ms; Inference p95: 3001.5 ms; Network/serialization p95: 7.07 ms; Dominant component: Inference
+asr,whisper-tiny,8,1,1.0,1.0,30471.33,53798.56,54098.78,0.05,N/A,Queueing p95: 27324.47 ms; Inference p95: 42421.37 ms; Network/serialization p95: 243.31 ms; Dominant component: Inference
+asr,whisper-tiny,8,1,2.0,2.0,22117.25,38374.06,42907.68,0.15,N/A,Queueing p95: 17848.11 ms; Inference p95: 24015.51 ms; Network/serialization p95: 101.6 ms; Dominant component: Inference
+asr,whisper-tiny,8,1,4.0,4.0,6106.61,12568.44,14413.59,0.2,N/A,Queueing p95: 4977.82 ms; Inference p95: 8988.31 ms; Network/serialization p95: 51.58 ms; Dominant component: Inference
+asr,whisper-tiny,8,1,8.0,8.0,1463.13,3077.4,3339.49,0.2,N/A,Queueing p95: 100.34 ms; Inference p95: 2970.77 ms; Network/serialization p95: 6.21 ms; Dominant component: Inference
+asr,whisper-tiny-onnx,1,1,1.0,1.0,,,,,N/A,No tested rate met the SLO.
+asr,whisper-tiny-onnx,1,1,2.0,2.0,,,,,N/A,No tested rate met the SLO.
+asr,whisper-tiny-onnx,1,1,4.0,4.0,34579.88,46968.01,49345.0,0.1,N/A,Queueing p95: 32751.29 ms; Inference p95: 24985.84 ms; Network/serialization p95: 90.76 ms; Dominant component: Queueing
+asr,whisper-tiny-onnx,1,1,8.0,8.0,13009.34,17455.6,18338.7,0.2,N/A,Queueing p95: 12448.07 ms; Inference p95: 10065.11 ms; Network/serialization p95: 15.77 ms; Dominant component: Queueing
+asr,whisper-tiny-onnx,4,1,1.0,1.0,,,,,N/A,No tested rate met the SLO.
+asr,whisper-tiny-onnx,4,1,2.0,2.0,,,,,N/A,No tested rate met the SLO.
+asr,whisper-tiny-onnx,4,1,4.0,4.0,36761.28,52668.74,55305.45,0.15,N/A,Queueing p95: 29487.62 ms; Inference p95: 35762.41 ms; Network/serialization p95: 79.6 ms; Dominant component: Inference
+asr,whisper-tiny-onnx,4,1,8.0,8.0,8831.49,13677.59,13846.16,0.2,N/A,Queueing p95: 8396.65 ms; Inference p95: 11520.01 ms; Network/serialization p95: 36.91 ms; Dominant component: Inference
+asr,whisper-tiny-onnx,8,1,1.0,1.0,,,,,N/A,No tested rate met the SLO.
+asr,whisper-tiny-onnx,8,1,2.0,2.0,,,,,N/A,No tested rate met the SLO.
+asr,whisper-tiny-onnx,8,1,4.0,4.0,35845.52,51422.75,55956.23,0.15,N/A,Queueing p95: 28875.2 ms; Inference p95: 38253.76 ms; Network/serialization p95: 77.76 ms; Dominant component: Inference
+asr,whisper-tiny-onnx,8,1,8.0,8.0,8391.0,13261.33,13562.53,0.2,N/A,Queueing p95: 8325.89 ms; Inference p95: 10059.51 ms; Network/serialization p95: 14.56 ms; Dominant component: Inference
+sentiment,cardiffnlp,1,1,1.0,1.0,989.22,2215.79,3677.3,0.2,74.66,Queueing p95: 0.26 ms; Inference p95: 2196.43 ms; Network/serialization p95: 100.5 ms; Dominant component: Inference
+sentiment,cardiffnlp,1,1,2.0,2.0,584.82,981.11,1757.18,0.2,74.66,Queueing p95: 0.2 ms; Inference p95: 961.57 ms; Network/serialization p95: 94.43 ms; Dominant component: Inference
+sentiment,cardiffnlp,1,1,4.0,4.0,288.36,664.74,853.67,0.2,74.66,Queueing p95: 0.29 ms; Inference p95: 657.12 ms; Network/serialization p95: 69.59 ms; Dominant component: Inference
+sentiment,cardiffnlp,1,1,8.0,8.0,101.11,189.72,292.39,0.2,74.66,Queueing p95: 0.23 ms; Inference p95: 184.13 ms; Network/serialization p95: 7.29 ms; Dominant component: Inference
+sentiment,cardiffnlp,4,1,1.0,1.0,1790.78,4228.41,5007.42,0.2,74.66,Queueing p95: 100.45 ms; Inference p95: 4121.78 ms; Network/serialization p95: 99.26 ms; Dominant component: Inference
+sentiment,cardiffnlp,4,1,2.0,2.0,584.9,1142.57,1648.78,0.2,74.66,Queueing p95: 100.36 ms; Inference p95: 1035.12 ms; Network/serialization p95: 9.67 ms; Dominant component: Inference
+sentiment,cardiffnlp,4,1,4.0,4.0,310.0,590.39,979.9,0.2,74.66,Queueing p95: 100.36 ms; Inference p95: 483.31 ms; Network/serialization p95: 9.28 ms; Dominant component: Inference
+sentiment,cardiffnlp,4,1,8.0,8.0,228.96,313.83,477.54,0.2,74.66,Queueing p95: 100.31 ms; Inference p95: 207.88 ms; Network/serialization p95: 7.59 ms; Dominant component: Inference
+sentiment,cardiffnlp,8,1,1.0,1.0,1237.93,1959.88,3222.1,0.2,74.66,Queueing p95: 100.33 ms; Inference p95: 1853.3 ms; Network/serialization p95: 99.74 ms; Dominant component: Inference
+sentiment,cardiffnlp,8,1,2.0,2.0,585.87,1258.77,2137.44,0.2,74.66,Queueing p95: 100.32 ms; Inference p95: 1152.91 ms; Network/serialization p95: 81.23 ms; Dominant component: Inference
+sentiment,cardiffnlp,8,1,4.0,4.0,288.48,787.69,1008.22,0.2,74.66,Queueing p95: 100.31 ms; Inference p95: 682.58 ms; Network/serialization p95: 8.3 ms; Dominant component: Inference
+sentiment,cardiffnlp,8,1,8.0,8.0,194.62,318.24,457.16,0.2,74.66,Queueing p95: 100.41 ms; Inference p95: 212.42 ms; Network/serialization p95: 6.69 ms; Dominant component: Inference
+sentiment,distilbert,1,1,1.0,1.0,886.09,1385.69,2308.53,0.2,36.81,Queueing p95: 0.16 ms; Inference p95: 1380.0 ms; Network/serialization p95: 97.41 ms; Dominant component: Inference
+sentiment,distilbert,1,1,2.0,2.0,388.37,594.28,749.06,0.2,36.81,Queueing p95: 0.18 ms; Inference p95: 587.94 ms; Network/serialization p95: 81.03 ms; Dominant component: Inference
+sentiment,distilbert,1,1,4.0,4.0,96.77,196.44,346.18,0.2,36.81,Queueing p95: 0.13 ms; Inference p95: 190.45 ms; Network/serialization p95: 6.98 ms; Dominant component: Inference
+sentiment,distilbert,1,1,8.0,8.0,36.7,95.45,155.93,0.2,36.81,Queueing p95: 0.14 ms; Inference p95: 87.72 ms; Network/serialization p95: 6.27 ms; Dominant component: Inference
+sentiment,distilbert,4,1,1.0,1.0,790.78,1576.57,2130.27,0.2,36.81,Queueing p95: 100.35 ms; Inference p95: 1469.59 ms; Network/serialization p95: 98.82 ms; Dominant component: Inference
+sentiment,distilbert,4,1,2.0,2.0,292.15,572.5,817.18,0.2,36.81,Queueing p95: 100.36 ms; Inference p95: 464.28 ms; Network/serialization p95: 94.7 ms; Dominant component: Inference
+sentiment,distilbert,4,1,4.0,4.0,212.48,317.68,402.09,0.2,36.81,Queueing p95: 100.33 ms; Inference p95: 209.85 ms; Network/serialization p95: 7.33 ms; Dominant component: Inference
+sentiment,distilbert,4,1,8.0,8.0,142.45,202.04,271.77,0.2,36.81,Queueing p95: 100.31 ms; Inference p95: 95.48 ms; Network/serialization p95: 7.37 ms; Dominant component: Queueing
+sentiment,distilbert,8,1,1.0,1.0,789.55,1824.37,2581.66,0.2,36.81,Queueing p95: 100.31 ms; Inference p95: 1625.5 ms; Network/serialization p95: 98.25 ms; Dominant component: Inference
+sentiment,distilbert,8,1,2.0,2.0,384.25,570.15,897.46,0.2,36.81,Queueing p95: 100.48 ms; Inference p95: 463.7 ms; Network/serialization p95: 6.78 ms; Dominant component: Inference
+sentiment,distilbert,8,1,4.0,4.0,206.03,471.9,502.82,0.2,36.81,Queueing p95: 100.36 ms; Inference p95: 364.79 ms; Network/serialization p95: 7.47 ms; Dominant component: Inference
+sentiment,distilbert,8,1,8.0,8.0,211.4,292.93,333.1,0.2,36.81,Queueing p95: 100.28 ms; Inference p95: 186.51 ms; Network/serialization p95: 7.39 ms; Dominant component: Inference
+sentiment,siebert,1,1,1.0,1.0,3935.59,10828.08,11735.25,0.2,43.75,Queueing p95: 5741.25 ms; Inference p95: 6849.38 ms; Network/serialization p95: 102.18 ms; Dominant component: Inference
+sentiment,siebert,1,1,2.0,2.0,1445.29,2883.58,5277.17,0.2,43.75,Queueing p95: 0.15 ms; Inference p95: 2878.58 ms; Network/serialization p95: 93.31 ms; Dominant component: Inference
+sentiment,siebert,1,1,4.0,4.0,774.03,1613.86,2753.59,0.2,43.75,Queueing p95: 0.16 ms; Inference p95: 1607.91 ms; Network/serialization p95: 57.03 ms; Dominant component: Inference
+sentiment,siebert,1,1,8.0,8.0,187.24,493.96,940.68,0.2,43.75,Queueing p95: 0.16 ms; Inference p95: 487.06 ms; Network/serialization p95: 6.13 ms; Dominant component: Inference
+sentiment,siebert,4,1,1.0,1.0,33488.92,50273.99,51581.63,0.2,43.75,Queueing p95: 30185.23 ms; Inference p95: 30124.79 ms; Network/serialization p95: 190.82 ms; Dominant component: Queueing
+sentiment,siebert,4,1,2.0,2.0,1498.79,3065.19,5171.25,0.2,43.75,Queueing p95: 100.34 ms; Inference p95: 2945.48 ms; Network/serialization p95: 93.3 ms; Dominant component: Inference
+sentiment,siebert,4,1,4.0,4.0,806.6,2151.14,2961.1,0.2,43.75,Queueing p95: 100.32 ms; Inference p95: 2044.08 ms; Network/serialization p95: 7.28 ms; Dominant component: Inference
+sentiment,siebert,4,1,8.0,8.0,353.19,787.06,947.59,0.2,43.75,Queueing p95: 100.35 ms; Inference p95: 681.3 ms; Network/serialization p95: 7.88 ms; Dominant component: Inference
+sentiment,siebert,8,1,1.0,1.0,4392.14,13185.88,14524.11,0.2,43.75,Queueing p95: 6176.2 ms; Inference p95: 6583.08 ms; Network/serialization p95: 188.15 ms; Dominant component: Inference
+sentiment,siebert,8,1,2.0,2.0,1587.68,2984.82,5293.16,0.2,43.75,Queueing p95: 100.34 ms; Inference p95: 2850.61 ms; Network/serialization p95: 82.7 ms; Dominant component: Inference
+sentiment,siebert,8,1,4.0,4.0,780.95,1466.84,2866.82,0.2,43.75,Queueing p95: 100.3 ms; Inference p95: 1361.68 ms; Network/serialization p95: 7.23 ms; Dominant component: Inference
+sentiment,siebert,8,1,8.0,8.0,292.58,584.49,819.85,0.2,43.75,Queueing p95: 100.3 ms; Inference p95: 479.2 ms; Network/serialization p95: 7.94 ms; Dominant component: Inference
+sentiment,tabularisai,1,1,1.0,1.0,686.83,1529.08,1819.13,0.2,50.7,Queueing p95: 0.25 ms; Inference p95: 1523.47 ms; Network/serialization p95: 101.01 ms; Dominant component: Inference
+sentiment,tabularisai,1,1,2.0,2.0,279.5,682.63,915.98,0.2,50.7,Queueing p95: 0.16 ms; Inference p95: 676.51 ms; Network/serialization p95: 71.51 ms; Dominant component: Inference
+sentiment,tabularisai,1,1,4.0,4.0,191.27,301.56,385.46,0.2,50.7,Queueing p95: 0.18 ms; Inference p95: 295.8 ms; Network/serialization p95: 6.63 ms; Dominant component: Inference
+sentiment,tabularisai,1,1,8.0,8.0,42.22,180.48,258.56,0.2,50.7,Queueing p95: 0.19 ms; Inference p95: 173.79 ms; Network/serialization p95: 8.74 ms; Dominant component: Inference
+sentiment,tabularisai,4,1,1.0,1.0,689.59,1173.7,2575.79,0.2,50.7,Queueing p95: 100.35 ms; Inference p95: 1068.48 ms; Network/serialization p95: 7.45 ms; Dominant component: Inference
+sentiment,tabularisai,4,1,2.0,2.0,342.8,574.64,978.68,0.2,50.7,Queueing p95: 100.32 ms; Inference p95: 468.17 ms; Network/serialization p95: 6.74 ms; Dominant component: Inference
+sentiment,tabularisai,4,1,4.0,4.0,196.6,303.09,535.8,0.2,50.7,Queueing p95: 100.33 ms; Inference p95: 196.13 ms; Network/serialization p95: 8.46 ms; Dominant component: Inference
+sentiment,tabularisai,4,1,8.0,8.0,161.24,231.37,259.81,0.2,50.7,Queueing p95: 100.27 ms; Inference p95: 125.25 ms; Network/serialization p95: 6.44 ms; Dominant component: Inference
+sentiment,tabularisai,8,1,1.0,1.0,892.23,1978.2,2376.21,0.2,50.7,Queueing p95: 100.34 ms; Inference p95: 1872.01 ms; Network/serialization p95: 86.35 ms; Dominant component: Inference
+sentiment,tabularisai,8,1,2.0,2.0,296.0,495.85,952.62,0.2,50.7,Queueing p95: 100.4 ms; Inference p95: 390.06 ms; Network/serialization p95: 6.55 ms; Dominant component: Inference
+sentiment,tabularisai,8,1,4.0,4.0,213.61,516.33,585.53,0.2,50.7,Queueing p95: 100.35 ms; Inference p95: 409.33 ms; Network/serialization p95: 7.1 ms; Dominant component: Inference
+sentiment,tabularisai,8,1,8.0,8.0,141.19,301.7,344.7,0.2,50.7,Queueing p95: 100.32 ms; Inference p95: 195.44 ms; Network/serialization p95: 7.19 ms; Dominant component: Inference

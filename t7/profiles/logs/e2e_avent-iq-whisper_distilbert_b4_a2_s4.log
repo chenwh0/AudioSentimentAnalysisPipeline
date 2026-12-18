@@ -1,0 +1,176 @@
+MODE: end-to-end
+ASR VARIANT: avent-iq-whisper
+SENTIMENT VARIANT: distilbert
+BATCH SIZE: 4
+REPLICAS: 1
+ASR CORES: 2.0
+SENTIMENT CORES: 4.0
+TOTAL CORES: 6.0
+COST: 6.0
+TARGET RATE: 0.05 RPS
+Submitted: 6
+
+PROFILE RESULTS
+mode: end-to-end
+asr_variant: avent-iq-whisper
+sentiment_variant: distilbert
+batch_size: 4
+replicas: 1
+asr_cores: 2.0
+sentiment_cores: 4.0
+total_cores: 6.0
+cost: 6.0
+target_rps: 0.05
+submitted: 6
+successful: 6
+failed: 0
+successful_throughput_rps: 0.05
+p50_ms: 8497.4
+p95_ms: 10510.43
+p99_ms: 10790.4
+asr_p50_ms: 8285.55
+asr_p95_ms: 10320.59
+asr_p99_ms: 10590.24
+sentiment_p50_ms: 218.31
+sentiment_p95_ms: 279.46
+sentiment_p99_ms: 291.0
+queue_p50_ms: 200.6
+queue_p95_ms: 200.63
+inference_p50_ms: 8266.76
+inference_p95_ms: 10298.27
+accuracy_percent: 50.0
+meets_slo: True
+MODE: end-to-end
+ASR VARIANT: avent-iq-whisper
+SENTIMENT VARIANT: distilbert
+BATCH SIZE: 4
+REPLICAS: 1
+ASR CORES: 2.0
+SENTIMENT CORES: 4.0
+TOTAL CORES: 6.0
+COST: 6.0
+TARGET RATE: 0.1 RPS
+Submitted: 12
+
+PROFILE RESULTS
+mode: end-to-end
+asr_variant: avent-iq-whisper
+sentiment_variant: distilbert
+batch_size: 4
+replicas: 1
+asr_cores: 2.0
+sentiment_cores: 4.0
+total_cores: 6.0
+cost: 6.0
+target_rps: 0.1
+submitted: 12
+successful: 12
+failed: 0
+successful_throughput_rps: 0.1
+p50_ms: 7931.55
+p95_ms: 10056.01
+p99_ms: 10232.96
+asr_p50_ms: 7758.23
+asr_p95_ms: 9796.44
+asr_p99_ms: 9937.14
+sentiment_p50_ms: 199.79
+sentiment_p95_ms: 259.24
+sentiment_p99_ms: 295.52
+queue_p50_ms: 200.55
+queue_p95_ms: 200.63
+inference_p50_ms: 7721.22
+inference_p95_ms: 9843.2
+accuracy_percent: 50.0
+meets_slo: True
+MODE: end-to-end
+ASR VARIANT: avent-iq-whisper
+SENTIMENT VARIANT: distilbert
+BATCH SIZE: 4
+REPLICAS: 1
+ASR CORES: 2.0
+SENTIMENT CORES: 4.0
+TOTAL CORES: 6.0
+COST: 6.0
+TARGET RATE: 0.15 RPS
+Submitted: 18
+
+PROFILE RESULTS
+mode: end-to-end
+asr_variant: avent-iq-whisper
+sentiment_variant: distilbert
+batch_size: 4
+replicas: 1
+asr_cores: 2.0
+sentiment_cores: 4.0
+total_cores: 6.0
+cost: 6.0
+target_rps: 0.15
+submitted: 18
+successful: 18
+failed: 0
+successful_throughput_rps: 0.15
+p50_ms: 13987.42
+p95_ms: 24624.02
+p99_ms: 25863.83
+asr_p50_ms: 13548.66
+asr_p95_ms: 23847.42
+asr_p99_ms: 25241.96
+sentiment_p50_ms: 309.13
+sentiment_p95_ms: 809.35
+sentiment_p99_ms: 810.22
+queue_p50_ms: 3781.1
+queue_p95_ms: 10645.6
+inference_p50_ms: 9491.1
+inference_p95_ms: 17163.16
+accuracy_percent: 50.0
+meets_slo: True
+MODE: end-to-end
+ASR VARIANT: avent-iq-whisper
+SENTIMENT VARIANT: distilbert
+BATCH SIZE: 4
+REPLICAS: 1
+ASR CORES: 2.0
+SENTIMENT CORES: 4.0
+TOTAL CORES: 6.0
+COST: 6.0
+TARGET RATE: 0.2 RPS
+Submitted: 24
+
+PROFILE RESULTS
+mode: end-to-end
+asr_variant: avent-iq-whisper
+sentiment_variant: distilbert
+batch_size: 4
+replicas: 1
+asr_cores: 2.0
+sentiment_cores: 4.0
+total_cores: 6.0
+cost: 6.0
+target_rps: 0.2
+submitted: 24
+successful: 24
+failed: 0
+successful_throughput_rps: 0.2
+p50_ms: 45278.31
+p95_ms: 70422.71
+p99_ms: 74541.19
+asr_p50_ms: 44318.11
+asr_p95_ms: 70066.94
+asr_p99_ms: 74158.84
+sentiment_p50_ms: 393.32
+sentiment_p95_ms: 959.22
+sentiment_p99_ms: 960.09
+queue_p50_ms: 14562.23
+queue_p95_ms: 49734.16
+inference_p50_ms: 25719.37
+inference_p95_ms: 34447.71
+accuracy_percent: 54.17
+meets_slo: False
+
+T7 PROFILES SUMMARY
+Mode: end-to-end
+Maximum tested rate meeting SLO: 0.15
+0.05 RPS | p95=10510.43 ms | throughput=0.05 | accuracy=50.0 | SLO=True
+0.1 RPS | p95=10056.01 ms | throughput=0.1 | accuracy=50.0 | SLO=True
+0.15 RPS | p95=24624.02 ms | throughput=0.15 | accuracy=50.0 | SLO=True
+0.2 RPS | p95=70422.71 ms | throughput=0.2 | accuracy=54.17 | SLO=False

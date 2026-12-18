@@ -1,0 +1,153 @@
+
+============================================================
+STAGE: asr
+VARIANT: s2t-small-librispeech
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 1.0
+COST: 1.0
+TARGET RATE: 0.05 RPS
+============================================================
+Submitted: 6
+
+EXPERIMENT RESULTS
+stage: asr
+variant: s2t-small-librispeech
+batch_size: 1
+replicas: 1
+cores_per_replica: 1.0
+cost: 1.0
+target_rps: 0.05
+submitted: 6
+successful: 6
+failed: 0
+successful_throughput_rps: 0.05
+p50_ms: 4443.58
+p95_ms: 29836.6
+p99_ms: 33303.7
+queue_p50_ms: 0.16
+queue_p95_ms: 10610.92
+inference_p50_ms: 3195.99
+inference_p95_ms: 26906.59
+network_serialization_p50_ms: 7.47
+network_serialization_p95_ms: 18.43
+accuracy_percent: None
+meets_slo: True
+
+============================================================
+STAGE: asr
+VARIANT: s2t-small-librispeech
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 1.0
+COST: 1.0
+TARGET RATE: 0.1 RPS
+============================================================
+Submitted: 12
+
+EXPERIMENT RESULTS
+stage: asr
+variant: s2t-small-librispeech
+batch_size: 1
+replicas: 1
+cores_per_replica: 1.0
+cost: 1.0
+target_rps: 0.1
+submitted: 12
+successful: 12
+failed: 0
+successful_throughput_rps: 0.1
+p50_ms: 9710.63
+p95_ms: 30946.59
+p99_ms: 34036.26
+queue_p50_ms: 1402.83
+queue_p95_ms: 20939.73
+inference_p50_ms: 3808.01
+inference_p95_ms: 22634.63
+network_serialization_p50_ms: 5.77
+network_serialization_p95_ms: 9.84
+accuracy_percent: None
+meets_slo: True
+
+============================================================
+STAGE: asr
+VARIANT: s2t-small-librispeech
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 1.0
+COST: 1.0
+TARGET RATE: 0.15 RPS
+============================================================
+Submitted: 18
+
+EXPERIMENT RESULTS
+stage: asr
+variant: s2t-small-librispeech
+batch_size: 1
+replicas: 1
+cores_per_replica: 1.0
+cost: 1.0
+target_rps: 0.15
+submitted: 18
+successful: 18
+failed: 0
+successful_throughput_rps: 0.15
+p50_ms: 23156.12
+p95_ms: 33261.5
+p99_ms: 33944.48
+queue_p50_ms: 16479.49
+queue_p95_ms: 26584.36
+inference_p50_ms: 2796.78
+inference_p95_ms: 15657.99
+network_serialization_p50_ms: 8.11
+network_serialization_p95_ms: 44.04
+accuracy_percent: None
+meets_slo: True
+
+============================================================
+STAGE: asr
+VARIANT: s2t-small-librispeech
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 1.0
+COST: 1.0
+TARGET RATE: 0.2 RPS
+============================================================
+Submitted: 24
+
+EXPERIMENT RESULTS
+stage: asr
+variant: s2t-small-librispeech
+batch_size: 1
+replicas: 1
+cores_per_replica: 1.0
+cost: 1.0
+target_rps: 0.2
+submitted: 24
+successful: 24
+failed: 0
+successful_throughput_rps: 0.2
+p50_ms: 31520.46
+p95_ms: 38265.72
+p99_ms: 40276.2
+queue_p50_ms: 26462.57
+queue_p95_ms: 33251.37
+inference_p50_ms: 3266.34
+inference_p95_ms: 12354.54
+network_serialization_p50_ms: 56.1
+network_serialization_p95_ms: 58.12
+accuracy_percent: None
+meets_slo: True
+
+============================================================
+T6 EXPERIMENT SUMMARY
+============================================================
+Stage: asr
+Variant: s2t-small-librispeech
+Maximum tested rate meeting SLO: 0.2
+
+All rates:
+0.05 RPS | p95=29836.6 ms | throughput=0.05 | meets SLO=True
+0.1 RPS | p95=30946.59 ms | throughput=0.1 | meets SLO=True
+0.15 RPS | p95=33261.5 ms | throughput=0.15 | meets SLO=True
+0.2 RPS | p95=38265.72 ms | throughput=0.2 | meets SLO=True

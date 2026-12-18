@@ -1,0 +1,38 @@
+# Prometheus additionalScrapeConfigs for Milestone 2 K3s stage services.
+# Loaded by t4/monitoring-values.yaml via Secret `additional-scrape-configs`
+# (key: `prometheus-additional.yaml`).
+#
+# Create/update the Secret in the monitoring namespace before Helm install/upgrade:
+#   kubectl create secret generic additional-scrape-configs \
+#     --from-file=prometheus-additional.yaml=t4/prometheus-additional.yaml \
+#     -n monitoring --dry-run=client -o yaml | kubectl apply -f -
+
+- job_name: "milestone2-pipeline-stages"
+  scrape_interval: 15s
+  scrape_timeout: 10s
+  metrics_path: /metrics
+  kubernetes_sd_configs:
+    - role: pod
+      namespaces:
+        names:
+          - default
+  relabel_configs:
+    # Scrape only pods from the asr and sentiment Deployments (t4/k3s/app.yaml)
+    - source_labels: [__meta_kubernetes_pod_label_app]
+      action: keep
+      regex: asr|sentiment
+    # Scrape only the Prometheus metrics port (8000) exposed by t3/server.py
+    - source_labels: [__meta_kubernetes_pod_container_port_number]
+      action: keep
+      regex: "8000"
+    # Ignore terminating or completed pods
+    - source_labels: [__meta_kubernetes_pod_phase]
+      action: keep
+      regex: Running
+    # Inject the `stage` label required by t4/t4-grafana.json dashboards
+    - source_labels: [__meta_kubernetes_pod_label_app]
+      target_label: stage
+    - source_labels: [__meta_kubernetes_namespace]
+      target_label: namespace
+    - source_labels: [__meta_kubernetes_pod_name]
+      target_label: pod

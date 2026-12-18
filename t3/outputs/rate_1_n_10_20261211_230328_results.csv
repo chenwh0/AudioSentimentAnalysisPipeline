@@ -1,0 +1,11 @@
+request_number,audio_id,ground_truth,transcription,prediction,correct,status,assertion_A1,assertion_A2,assertion_A3,assertion_pass,speech_rate_words_per_second,confidence,real_time_factor,end_to_end_latency_seconds,dispatch_to_completion_seconds,client_dispatch_delay_seconds,asr_latency_seconds,sentiment_latency_seconds,scheduled_at_offset_seconds,completed_at_offset_seconds,error
+0,id10282_neQO6_CUY4w_00006,Neutral,,,False,failed,False,False,False,False,,,,35.29619579401333,35.29437077700277,0.0018250170105602592,0,0,174557.325780925,174592.621976719,'clip_duration_seconds'
+1,id10308_vbxURBaCGr0_00001,Positive,,,False,failed,False,False,False,False,,,,232.63176614700933,232.62923164799577,0.002534499013563618,0,0,174558.325780925,174790.957547072,'clip_duration_seconds'
+2,id10309_XMLMvfrgdzY_00009,Neutral,,,False,failed,False,False,False,False,,,,231.62809302500682,231.6266799280129,0.0014130969939287752,0,0,174559.325780925,174790.95387395,'clip_duration_seconds'
+3,id10296_tlP585mCdl0_00006,Neutral,,,False,failed,False,False,False,False,,,,230.63272351401974,230.63090639701113,0.0018171170086134225,0,0,174560.325780925,174790.958504439,'clip_duration_seconds'
+4,id10290_KacOkTDTi-g_00001,Positive,,,False,failed,False,False,False,False,,,,229.62909873001627,229.6277975809935,0.0013011490227654576,0,0,174561.325780925,174790.954879655,'clip_duration_seconds'
+5,id10276_YloBWJxXzMI_00003,Neutral,,,False,failed,False,False,False,False,,,,228.6295793960162,228.62825439701555,0.0013249990006443113,0,0,174562.325780925,174790.955360321,'clip_duration_seconds'
+6,id10276_FDhJhEu0JUM_00010,Neutral,,,False,failed,False,False,False,False,,,,227.6329655330046,227.631634202,0.001331331004621461,0,0,174563.325780925,174790.958746458,'clip_duration_seconds'
+7,id10291_98qWWArcL3Y_00004,Positive,,,False,failed,False,False,False,False,,,,226.63064911801484,226.62927745099296,0.0013716670218855143,0,0,174564.325780925,174790.956430043,'clip_duration_seconds'
+8,id10293_gegIAYxfpVA_00005,Neutral,,,False,failed,False,False,False,False,,,,225.63198589501553,225.63057656399906,0.0014093310164753348,0,0,174565.325780925,174790.95776682,'clip_duration_seconds'
+9,id10294_zIkTBKfnbso_00004,Neutral,,,False,failed,False,False,False,False,,,,268.89602702500997,268.89471015598974,0.0013168690202292055,0,0,174566.325780925,174835.22180795,'clip_duration_seconds'

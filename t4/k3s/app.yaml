@@ -1,0 +1,163 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: asr
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: asr
+  template:
+    metadata:
+      labels:
+        app: asr
+    spec:
+      containers:
+      - name: asr
+        image: docker.io/library/t2-model-server:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 50051
+        - containerPort: 8000
+        env:
+        - name: SERVICE_TYPE
+          value: "asr"
+        - name: ASR_MODEL_VARIANT
+          valueFrom:
+            configMapKeyRef:
+              name: milestone2-config
+              key: ASR_MODEL_VARIANT
+        - name: MODEL_BUCKET
+          value: "model-registry"
+        - name: MINIO_ENDPOINT
+          value: "http://172.17.0.1:9000"
+        - name: MINIO_ROOT_USER
+          valueFrom:
+            secretKeyRef:
+              name: silo-credentials
+              key: username
+        - name: MINIO_ROOT_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: silo-credentials
+              key: password
+        - name: GRPC_PORT
+          value: "50051"
+        - name: METRICS_PORT
+          value: "8000"
+        - name: BATCH_SIZE
+          value: "8"
+        - name: BATCH_TIMEOUT_MS
+          value: "100"
+        resources:
+          requests:
+            cpu: "500m"
+            memory: "2Gi"
+          limits:
+            cpu: "1"
+            memory: "4Gi"
+        volumeMounts:
+        - name: models
+          mountPath: /models
+      volumes:
+      - name: models
+        emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: asr
+  labels:
+    app: asr
+spec:
+  selector:
+    app: asr
+  ports:
+  - name: grpc
+    port: 50051
+    targetPort: 50051
+  - name: metrics
+    port: 8000
+    targetPort: 8000
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: sentiment
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: sentiment
+  template:
+    metadata:
+      labels:
+        app: sentiment
+    spec:
+      containers:
+      - name: sentiment
+        image: docker.io/library/t2-model-server:latest
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 50051
+        - containerPort: 8000
+        env:
+        - name: SERVICE_TYPE
+          value: "sentiment"
+        - name: SENTIMENT_MODEL_VARIANT
+          valueFrom:
+            configMapKeyRef:
+              name: milestone2-config
+              key: SENTIMENT_MODEL_VARIANT        
+        - name: MODEL_BUCKET
+          value: "model-registry"
+        - name: MINIO_ENDPOINT
+          value: "http://172.17.0.1:9000"
+        - name: MINIO_ROOT_USER
+          valueFrom:
+            secretKeyRef:
+              name: silo-credentials
+              key: username
+        - name: MINIO_ROOT_PASSWORD
+          valueFrom:
+            secretKeyRef:
+              name: silo-credentials
+              key: password
+        - name: GRPC_PORT
+          value: "50051"
+        - name: METRICS_PORT
+          value: "8000"
+        - name: BATCH_SIZE
+          value: "8"
+        - name: BATCH_TIMEOUT_MS
+          value: "100"
+        resources:
+          requests:
+            cpu: "500m"
+            memory: "2Gi"
+          limits:
+            cpu: "1"
+            memory: "4Gi"
+        volumeMounts:
+        - name: models
+          mountPath: /models
+      volumes:
+      - name: models
+        emptyDir: {}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: sentiment
+  labels:
+    app: sentiment
+spec:
+  selector:
+    app: sentiment
+  ports:
+  - name: grpc
+    port: 50051
+    targetPort: 50051
+  - name: metrics
+    port: 8000
+    targetPort: 8000

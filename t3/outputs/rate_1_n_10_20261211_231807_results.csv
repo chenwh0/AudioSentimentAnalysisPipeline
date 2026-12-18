@@ -1,0 +1,51 @@
+request_number,audio_id,ground_truth,transcription,prediction,correct,status,assertion_A1,assertion_A2,assertion_A3,assertion_pass,speech_rate_words_per_second,confidence,real_time_factor,end_to_end_latency_seconds,dispatch_to_completion_seconds,client_dispatch_delay_seconds,asr_latency_seconds,sentiment_latency_seconds,scheduled_at_offset_seconds,completed_at_offset_seconds,error
+0,id10282_neQO6_CUY4w_00006,Neutral,,,False,failed,False,False,False,False,,,,300.0243345820054,300.0224985209934,0.0018360610119998455,0,0,175435.948117078,175735.97245166,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>"
+1,id10308_vbxURBaCGr0_00001,Positive,,,False,failed,False,False,False,False,,,,300.00615679699695,300.004668997979,0.0014877990179229528,0,0,175436.948117078,175736.954273875,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>"
+2,id10309_XMLMvfrgdzY_00009,Neutral,,,False,failed,False,False,False,False,,,,300.0085357140051,300.0053030079871,0.0032327060180250555,0,0,175437.948117078,175737.956652792,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>"
+3,id10296_tlP585mCdl0_00006,Neutral,,,False,failed,False,False,False,False,,,,300.00847708800575,300.00466908098315,0.0038080070225987583,0,0,175438.948117078,175738.956594166,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>"
+4,id10290_KacOkTDTi-g_00001,Positive,,,False,failed,False,False,False,False,,,,300.01069484002073,300.0070528930228,0.0036419469979591668,0,0,175439.948117078,175739.958811918,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Stream removed (Deadline Exceeded)""
+	debug_error_string = ""DEADLINE_EXCEEDED:Stream removed (Deadline Exceeded)""
+>"
+5,id10276_YloBWJxXzMI_00003,Neutral,,,False,failed,False,False,False,False,,,,300.004878437001,300.00357321999036,0.0013052170106675476,0,0,175440.948117078,175740.952995515,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>"
+6,id10276_FDhJhEu0JUM_00010,Neutral,,,False,failed,False,False,False,False,,,,300.00746801900095,300.0051753720036,0.0022926469973754138,0,0,175441.948117078,175741.955585097,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>"
+7,id10291_98qWWArcL3Y_00004,Positive,,,False,failed,False,False,False,False,,,,300.0109571549983,300.0096944439865,0.0012627110118046403,0,0,175442.948117078,175742.959074233,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Stream removed (Deadline Exceeded)""
+	debug_error_string = ""DEADLINE_EXCEEDED:Stream removed (Deadline Exceeded)""
+>"
+8,id10293_gegIAYxfpVA_00005,Neutral,,,False,failed,False,False,False,False,,,,300.0072488709993,300.0059735069808,0.001275364018511027,0,0,175443.948117078,175743.955365949,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>"
+9,id10294_zIkTBKfnbso_00004,Neutral,,,False,failed,False,False,False,False,,,,300.0083731680061,300.00706084500416,0.0013123230019118637,0,0,175444.948117078,175744.956490246,"<_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.DEADLINE_EXCEEDED
+	details = ""Deadline Exceeded""
+	debug_error_string = ""DEADLINE_EXCEEDED:Deadline Exceeded""
+>"

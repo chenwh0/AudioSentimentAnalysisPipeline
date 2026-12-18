@@ -1,0 +1,78 @@
+services:
+  silo:
+    image: pgsty/silo:RELEASE.2026-12-07T07-00-00Z
+    container_name: silo
+    restart: unless-stopped
+    cpus: "1.0"
+    command: server /data --console-address ":9001"
+
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      MINIO_UPDATE: "off"
+
+    ports:
+      - "9000:9000"  # S3 API
+      - "9001:9001"  # Web console
+
+    volumes:
+      - silo_data:/data
+
+  asr:
+    build: ./t3
+    image: t2-model-server:latest
+    container_name: asr-server
+    restart: unless-stopped
+    cpus: "1.0"
+    depends_on:
+      - silo
+    environment:
+      SERVICE_TYPE: asr
+      ASR_MODEL_VARIANT: ${ASR_MODEL_VARIANT:-whisper-tiny-onnx}
+      MODEL_PREFIX: ""
+      MODEL_BUCKET: model-registry
+      MINIO_ENDPOINT: http://silo:9000
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      GRPC_PORT: 50051
+      METRICS_PORT: 8000
+      BATCH_SIZE: ${BATCH_SIZE:-8}
+      BATCH_TIMEOUT_MS: ${BATCH_TIMEOUT_MS:-100}
+      MAX_QUEUE_SIZE: 1000
+    ports:
+      - "50051:50051"
+      - "8001:8000"
+    volumes:
+      - asr_models:/models
+
+  sentiment:
+    image: t2-model-server:latest
+    container_name: sentiment-server
+    restart: unless-stopped
+    cpus: "1.0"
+    depends_on:
+      - silo
+    environment:
+      SERVICE_TYPE: sentiment
+      SENTIMENT_MODEL_VARIANT: ${SENTIMENT_MODEL_VARIANT:-cardiffnlp}
+      SENTIMENT_TAU: ${SENTIMENT_TAU:-0.99}
+      MODEL_PREFIX: ""
+      MODEL_BUCKET: model-registry
+      MINIO_ENDPOINT: http://silo:9000
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
+      GRPC_PORT: 50051
+      METRICS_PORT: 8000
+      BATCH_SIZE: ${BATCH_SIZE:-8}
+      BATCH_TIMEOUT_MS: ${BATCH_TIMEOUT_MS:-100}
+      MAX_QUEUE_SIZE: 1000
+    ports:
+      - "50052:50051"
+      - "8002:8000"
+    volumes:
+      - sentiment_models:/models
+
+volumes:
+  silo_data:
+  asr_models:
+  sentiment_models:

@@ -1,0 +1,153 @@
+
+============================================================
+STAGE: sentiment
+VARIANT: cardiffnlp
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 4.0
+COST: 4.0
+TARGET RATE: 0.05 RPS
+============================================================
+Submitted: 6
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: cardiffnlp
+batch_size: 1
+replicas: 1
+cores_per_replica: 4.0
+cost: 4.0
+target_rps: 0.05
+submitted: 6
+successful: 6
+failed: 0
+successful_throughput_rps: 0.05
+p50_ms: 308.41
+p95_ms: 1054.38
+p99_ms: 1170.98
+queue_p50_ms: 0.15
+queue_p95_ms: 0.16
+inference_p50_ms: 299.47
+inference_p95_ms: 1048.74
+network_serialization_p50_ms: 5.85
+network_serialization_p95_ms: 9.52
+accuracy_percent: 66.67
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: cardiffnlp
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 4.0
+COST: 4.0
+TARGET RATE: 0.1 RPS
+============================================================
+Submitted: 12
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: cardiffnlp
+batch_size: 1
+replicas: 1
+cores_per_replica: 4.0
+cost: 4.0
+target_rps: 0.1
+submitted: 12
+successful: 12
+failed: 0
+successful_throughput_rps: 0.1
+p50_ms: 182.39
+p95_ms: 706.4
+p99_ms: 921.35
+queue_p50_ms: 0.11
+queue_p95_ms: 0.14
+inference_p50_ms: 174.97
+inference_p95_ms: 699.55
+network_serialization_p50_ms: 6.23
+network_serialization_p95_ms: 7.42
+accuracy_percent: 75.0
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: cardiffnlp
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 4.0
+COST: 4.0
+TARGET RATE: 0.15 RPS
+============================================================
+Submitted: 18
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: cardiffnlp
+batch_size: 1
+replicas: 1
+cores_per_replica: 4.0
+cost: 4.0
+target_rps: 0.15
+submitted: 18
+successful: 18
+failed: 0
+successful_throughput_rps: 0.15
+p50_ms: 186.95
+p95_ms: 471.35
+p99_ms: 748.12
+queue_p50_ms: 0.11
+queue_p95_ms: 0.13
+inference_p50_ms: 181.85
+inference_p95_ms: 465.39
+network_serialization_p50_ms: 4.86
+network_serialization_p95_ms: 6.61
+accuracy_percent: 77.78
+meets_slo: True
+
+============================================================
+STAGE: sentiment
+VARIANT: cardiffnlp
+BATCH SIZE: 1
+REPLICAS: 1
+CORES PER REPLICA: 4.0
+COST: 4.0
+TARGET RATE: 0.2 RPS
+============================================================
+Submitted: 24
+
+EXPERIMENT RESULTS
+stage: sentiment
+variant: cardiffnlp
+batch_size: 1
+replicas: 1
+cores_per_replica: 4.0
+cost: 4.0
+target_rps: 0.2
+submitted: 24
+successful: 24
+failed: 0
+successful_throughput_rps: 0.2
+p50_ms: 288.36
+p95_ms: 664.74
+p99_ms: 853.67
+queue_p50_ms: 0.14
+queue_p95_ms: 0.29
+inference_p50_ms: 281.2
+inference_p95_ms: 657.12
+network_serialization_p50_ms: 6.57
+network_serialization_p95_ms: 69.59
+accuracy_percent: 79.17
+meets_slo: True
+
+============================================================
+T6 EXPERIMENT SUMMARY
+============================================================
+Stage: sentiment
+Variant: cardiffnlp
+Maximum tested rate meeting SLO: 0.2
+
+All rates:
+0.05 RPS | p95=1054.38 ms | throughput=0.05 | meets SLO=True
+0.1 RPS | p95=706.4 ms | throughput=0.1 | meets SLO=True
+0.15 RPS | p95=471.35 ms | throughput=0.15 | meets SLO=True
+0.2 RPS | p95=664.74 ms | throughput=0.2 | meets SLO=True

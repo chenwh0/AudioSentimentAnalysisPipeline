@@ -1,0 +1,16 @@
+boto3
+grpcio
+numpy==1.26.4
+soundfile
+scipy
+prometheus-client
+protobuf
+python-dotenv
+
+transformers==4.44.2
+optimum==1.27.0
+onnxruntime==1.20.1
+onnx==1.17.0
+sentencepiece==0.2.0
+datasets==3.1.0
+pyarrow==18.1.0

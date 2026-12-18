@@ -1,0 +1,153 @@
+
+============================================================
+STAGE: asr
+VARIANT: whisper-tiny-onnx
+BATCH SIZE: 8
+REPLICAS: 1
+CORES PER REPLICA: 1.0
+COST: 1.0
+TARGET RATE: 0.05 RPS
+============================================================
+Submitted: 6
+
+EXPERIMENT RESULTS
+stage: asr
+variant: whisper-tiny-onnx
+batch_size: 8
+replicas: 1
+cores_per_replica: 1.0
+cost: 1.0
+target_rps: 0.05
+submitted: 6
+successful: 6
+failed: 0
+successful_throughput_rps: 0.05
+p50_ms: 127959.09
+p95_ms: 201393.49
+p99_ms: 205393.58
+queue_p50_ms: 17635.86
+queue_p95_ms: 44530.54
+inference_p50_ms: 110204.39
+inference_p95_ms: 156768.69
+network_serialization_p50_ms: 69.28
+network_serialization_p95_ms: 166.75
+accuracy_percent: None
+meets_slo: False
+
+============================================================
+STAGE: asr
+VARIANT: whisper-tiny-onnx
+BATCH SIZE: 8
+REPLICAS: 1
+CORES PER REPLICA: 1.0
+COST: 1.0
+TARGET RATE: 0.1 RPS
+============================================================
+Submitted: 12
+
+EXPERIMENT RESULTS
+stage: asr
+variant: whisper-tiny-onnx
+batch_size: 8
+replicas: 1
+cores_per_replica: 1.0
+cost: 1.0
+target_rps: 0.1
+submitted: 12
+successful: 12
+failed: 0
+successful_throughput_rps: 0.1
+p50_ms: 206500.32
+p95_ms: 256000.15
+p99_ms: 260398.95
+queue_p50_ms: 104140.22
+queue_p95_ms: 153687.63
+inference_p50_ms: 102214.48
+inference_p95_ms: 165220.0
+network_serialization_p50_ms: 91.75
+network_serialization_p95_ms: 190.08
+accuracy_percent: None
+meets_slo: False
+
+============================================================
+STAGE: asr
+VARIANT: whisper-tiny-onnx
+BATCH SIZE: 8
+REPLICAS: 1
+CORES PER REPLICA: 1.0
+COST: 1.0
+TARGET RATE: 0.15 RPS
+============================================================
+Submitted: 18
+
+EXPERIMENT RESULTS
+stage: asr
+variant: whisper-tiny-onnx
+batch_size: 8
+replicas: 1
+cores_per_replica: 1.0
+cost: 1.0
+target_rps: 0.15
+submitted: 18
+successful: 17
+failed: 1
+successful_throughput_rps: 0.142
+p50_ms: 269864.46
+p95_ms: 299883.61
+p99_ms: 299979.95
+queue_p50_ms: 128797.03
+queue_p95_ms: 247893.8
+inference_p50_ms: 137456.78
+inference_p95_ms: 170168.07
+network_serialization_p50_ms: 76.37
+network_serialization_p95_ms: 20703.87
+accuracy_percent: None
+meets_slo: False
+
+============================================================
+STAGE: asr
+VARIANT: whisper-tiny-onnx
+BATCH SIZE: 8
+REPLICAS: 1
+CORES PER REPLICA: 1.0
+COST: 1.0
+TARGET RATE: 0.2 RPS
+============================================================
+Submitted: 24
+
+EXPERIMENT RESULTS
+stage: asr
+variant: whisper-tiny-onnx
+batch_size: 8
+replicas: 1
+cores_per_replica: 1.0
+cost: 1.0
+target_rps: 0.2
+submitted: 24
+successful: 14
+failed: 10
+successful_throughput_rps: 0.117
+p50_ms: 290273.94
+p95_ms: 300007.91
+p99_ms: 300007.94
+queue_p50_ms: 33677.78
+queue_p95_ms: 151013.35
+inference_p50_ms: 167938.58
+inference_p95_ms: 167938.58
+network_serialization_p50_ms: 105.12
+network_serialization_p95_ms: 242.52
+accuracy_percent: None
+meets_slo: False
+
+============================================================
+T6 EXPERIMENT SUMMARY
+============================================================
+Stage: asr
+Variant: whisper-tiny-onnx
+Maximum tested rate meeting SLO: None
+
+All rates:
+0.05 RPS | p95=201393.49 ms | throughput=0.05 | meets SLO=False
+0.1 RPS | p95=256000.15 ms | throughput=0.1 | meets SLO=False
+0.15 RPS | p95=299883.61 ms | throughput=0.142 | meets SLO=False
+0.2 RPS | p95=300007.91 ms | throughput=0.117 | meets SLO=False
