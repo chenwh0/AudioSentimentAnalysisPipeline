@@ -447,7 +447,6 @@ echo ""
 echo "END-TO-END EXPERIMENTS COMPLETED"
 END_PHASE_1
 
-# PHASE 2: GOLD-INPUT ABLATION
 echo ""
 echo "========================================"
 echo "PHASE 2: GOLD-INPUT ABLATION"
