@@ -1,0 +1,176 @@
+MODE: end-to-end
+ASR VARIANT: whisper-tiny-onnx
+SENTIMENT VARIANT: siebert
+BATCH SIZE: 8
+REPLICAS: 1
+ASR CORES: 4.0
+SENTIMENT CORES: 4.0
+TOTAL CORES: 8.0
+COST: 8.0
+TARGET RATE: 0.05 RPS
+Submitted: 6
+
+PROFILE RESULTS
+mode: end-to-end
+asr_variant: whisper-tiny-onnx
+sentiment_variant: siebert
+batch_size: 8
+replicas: 1
+asr_cores: 4.0
+sentiment_cores: 4.0
+total_cores: 8.0
+cost: 8.0
+target_rps: 0.05
+submitted: 6
+successful: 6
+failed: 0
+successful_throughput_rps: 0.05
+p50_ms: 11687.39
+p95_ms: 20488.3
+p99_ms: 20969.41
+asr_p50_ms: 10918.4
+asr_p95_ms: 19472.32
+asr_p99_ms: 19940.62
+sentiment_p50_ms: 913.52
+sentiment_p95_ms: 1128.79
+sentiment_p99_ms: 1154.73
+queue_p50_ms: 200.63
+queue_p95_ms: 236.5
+inference_p50_ms: 11476.05
+inference_p95_ms: 20277.04
+accuracy_percent: 16.67
+meets_slo: True
+MODE: end-to-end
+ASR VARIANT: whisper-tiny-onnx
+SENTIMENT VARIANT: siebert
+BATCH SIZE: 8
+REPLICAS: 1
+ASR CORES: 4.0
+SENTIMENT CORES: 4.0
+TOTAL CORES: 8.0
+COST: 8.0
+TARGET RATE: 0.1 RPS
+Submitted: 12
+
+PROFILE RESULTS
+mode: end-to-end
+asr_variant: whisper-tiny-onnx
+sentiment_variant: siebert
+batch_size: 8
+replicas: 1
+asr_cores: 4.0
+sentiment_cores: 4.0
+total_cores: 8.0
+cost: 8.0
+target_rps: 0.1
+submitted: 12
+successful: 12
+failed: 0
+successful_throughput_rps: 0.1
+p50_ms: 24699.78
+p95_ms: 33035.19
+p99_ms: 35328.24
+asr_p50_ms: 22488.9
+asr_p95_ms: 30502.43
+asr_p99_ms: 32492.66
+sentiment_p50_ms: 2222.76
+sentiment_p95_ms: 3486.15
+sentiment_p99_ms: 4045.64
+queue_p50_ms: 3551.44
+queue_p95_ms: 12970.45
+inference_p50_ms: 17493.34
+inference_p95_ms: 23330.5
+accuracy_percent: 8.33
+meets_slo: True
+MODE: end-to-end
+ASR VARIANT: whisper-tiny-onnx
+SENTIMENT VARIANT: siebert
+BATCH SIZE: 8
+REPLICAS: 1
+ASR CORES: 4.0
+SENTIMENT CORES: 4.0
+TOTAL CORES: 8.0
+COST: 8.0
+TARGET RATE: 0.15 RPS
+Submitted: 18
+
+PROFILE RESULTS
+mode: end-to-end
+asr_variant: whisper-tiny-onnx
+sentiment_variant: siebert
+batch_size: 8
+replicas: 1
+asr_cores: 4.0
+sentiment_cores: 4.0
+total_cores: 8.0
+cost: 8.0
+target_rps: 0.15
+submitted: 18
+successful: 18
+failed: 0
+successful_throughput_rps: 0.15
+p50_ms: 31821.89
+p95_ms: 43901.49
+p99_ms: 52332.6
+asr_p50_ms: 28127.65
+asr_p95_ms: 40262.97
+asr_p99_ms: 50238.89
+sentiment_p50_ms: 3979.87
+sentiment_p95_ms: 5099.24
+sentiment_p99_ms: 5101.46
+queue_p50_ms: 8324.6
+queue_p95_ms: 17588.73
+inference_p50_ms: 23974.29
+inference_p95_ms: 28711.9
+accuracy_percent: 16.67
+meets_slo: True
+MODE: end-to-end
+ASR VARIANT: whisper-tiny-onnx
+SENTIMENT VARIANT: siebert
+BATCH SIZE: 8
+REPLICAS: 1
+ASR CORES: 4.0
+SENTIMENT CORES: 4.0
+TOTAL CORES: 8.0
+COST: 8.0
+TARGET RATE: 0.2 RPS
+Submitted: 24
+
+PROFILE RESULTS
+mode: end-to-end
+asr_variant: whisper-tiny-onnx
+sentiment_variant: siebert
+batch_size: 8
+replicas: 1
+asr_cores: 4.0
+sentiment_cores: 4.0
+total_cores: 8.0
+cost: 8.0
+target_rps: 0.2
+submitted: 24
+successful: 24
+failed: 0
+successful_throughput_rps: 0.2
+p50_ms: 42496.77
+p95_ms: 72948.15
+p99_ms: 77548.62
+asr_p50_ms: 36139.68
+asr_p95_ms: 63423.58
+asr_p99_ms: 67476.92
+sentiment_p50_ms: 7544.8
+sentiment_p95_ms: 10070.7
+sentiment_p99_ms: 10072.03
+queue_p50_ms: 9256.74
+queue_p95_ms: 36217.83
+inference_p50_ms: 29101.87
+inference_p95_ms: 57543.54
+accuracy_percent: 25.0
+meets_slo: False
+
+T7 PROFILES SUMMARY
+Mode: end-to-end
+Maximum tested rate meeting SLO: 0.15
+0.05 RPS | p95=20488.3 ms | throughput=0.05 | accuracy=16.67 | SLO=True
+0.1 RPS | p95=33035.19 ms | throughput=0.1 | accuracy=8.33 | SLO=True
+0.15 RPS | p95=43901.49 ms | throughput=0.15 | accuracy=16.67 | SLO=True
+0.2 RPS | p95=72948.15 ms | throughput=0.2 | accuracy=25.0 | SLO=False

@@ -406,8 +406,7 @@ echo "Duration per rate: $DURATION"
 echo ""
 echo "Estimated end-to-end configurations: $(( ${#ASR_VARIANTS[@]} * ${#SENTIMENT_VARIANTS[@]} * ${#ASR_CORES[@]} ))"
 
-
-# PHASE 1: END-TO-END
+: <<'END_PHASE_1'
 echo ""
 echo "========================================"
 echo "PHASE 1: END-TO-END EXPERIMENTS"
@@ -446,7 +445,7 @@ done
 
 echo ""
 echo "END-TO-END EXPERIMENTS COMPLETED"
-
+END_PHASE_1
 
 # PHASE 2: GOLD-INPUT ABLATION
 echo ""

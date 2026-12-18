@@ -320,6 +320,7 @@ def main():
     parser.add_argument("--asr-address", default=DEFAULT_ASR_ADDRESS)
     parser.add_argument("--sentiment-address", default=DEFAULT_SENTIMENT_ADDRESS)
     parser.add_argument("--pool", default=DEFAULT_POOL)
+    parser.add_argument("--gold-column", default="pseudo_gold_transcript")
     parser.add_argument("--prepare-cache", action="store_true")
     parser.add_argument("--batch-size", type=int, default=DEFAULT_BATCH_SIZE)
     parser.add_argument("--replicas", type=int, default=DEFAULT_REPLICAS)
@@ -356,7 +357,7 @@ def main():
     if not rates or any(rate <= 0 for rate in rates):
         parser.error("Rates must be positive")
 
-    records = load_pool(args.pool, args.mode, DEFAULT_GOLD_COLUMN)
+    records = load_pool(args.pool, args.mode, args.gold_column)
     summaries = []
 
     for rate in rates:

@@ -224,31 +224,52 @@ Each stage was profiled across **4 variants x 4 CPU configs (`1, 2, 4, 8` cores,
 |---|---|---:|---:|---:|---:|---:|---:|---:|:---:|---:|
 | `avent-iq-whisper` | `cardiffnlp` | 4 | 2 / 4 (6) | 0.15 | 11,082.4 | 14,357.5 | 16,829.5 | 58,148.0 | No | 0.5958 |
 | **`avent-iq-whisper`** | **`cardiffnlp`** | **4** | **4 / 2 (6)** | **0.20** | **3,998.9** | **4,990.3** | **6,000.0** | **4,990.3** | **Yes** | **0.5958** |
+| `avent-iq-whisper` | `cardiffnlp` | 4 | 4 / 4 (8) | 0.20 | — | 4,726.4 | — | 4,726.4 | Yes | 0.5958 |
 | `avent-iq-whisper` | `distilbert` | 4 | 2 / 4 (6) | 0.15 | 13,987.4 | 24,624.0 | 25,863.8 | 70,422.7 | No | 0.4412 |
 | `avent-iq-whisper` | `distilbert` | 4 | 4 / 2 (6) | 0.20 | 3,892.6 | 4,577.3 | 6,825.2 | 4,577.3 | Yes | 0.4412 |
+| `avent-iq-whisper` | `distilbert` | 4 | 4 / 4 (8) | 0.20 | — | 4,655.9 | — | 4,655.9 | Yes | 0.4412 |
 | `avent-iq-whisper` | `siebert` | 4 | 2 / 4 (6) | 0.15 | 16,388.7 | 26,343.1 | 28,730.5 | 68,249.4 | No | 0.3208 |
 | `avent-iq-whisper` | `siebert` | 4 | 4 / 2 (6) | 0.20 | 4,544.0 | 9,903.0 | 10,100.3 | 9,903.0 | Yes | 0.3208 |
+| `avent-iq-whisper` | `siebert` | 4 | 4 / 4 (8) | 0.20 | — | 5,683.6 | — | 5,683.6 | Yes | 0.3208 |
 | `avent-iq-whisper` | `tabularisai` | 4 | 2 / 4 (6) | 0.15 | 13,888.0 | 23,352.9 | 25,743.8 | 65,651.9 | No | 0.3361 |
 | `avent-iq-whisper` | `tabularisai` | 4 | 4 / 2 (6) | 0.20 | 3,729.9 | 4,772.0 | 5,634.6 | 4,772.0 | Yes | 0.3361 |
+| `avent-iq-whisper` | `tabularisai` | 4 | 4 / 4 (8) | 0.20 | — | 4,387.6 | — | 4,387.6 | Yes | 0.3361 |
 | `s2t-small-librispeech` | `cardiffnlp` | 4 | 2 / 4 (6) | 0.20 | 2,258.3 | 13,952.2 | 15,503.6 | 13,952.2 | Yes | 0.5765 |
 | `s2t-small-librispeech` | `cardiffnlp` | 4 | 4 / 2 (6) | 0.20 | 2,190.0 | 10,808.4 | 11,680.9 | 10,808.4 | Yes | 0.5765 |
+| `s2t-small-librispeech` | `cardiffnlp` | 4 | 4 / 4 (8) | 0.20 | — | 12,209.8 | — | 12,209.8 | Yes | 0.5765 |
 | `s2t-small-librispeech` | `distilbert` | 4 | 2 / 4 (6) | 0.20 | 2,290.5 | 13,268.0 | 15,311.9 | 13,268.0 | Yes | 0.4369 |
 | `s2t-small-librispeech` | `distilbert` | 4 | 4 / 2 (6) | 0.20 | 1,898.7 | 10,419.7 | 11,682.5 | 10,419.7 | Yes | 0.4369 |
+| `s2t-small-librispeech` | `distilbert` | 4 | 4 / 4 (8) | 0.20 | — | 10,133.6 | — | 10,133.6 | Yes | 0.4369 |
 | `s2t-small-librispeech` | `siebert` | 4 | 2 / 4 (6) | 0.20 | 2,674.6 | 15,499.4 | 16,935.8 | 15,499.4 | Yes | 0.3108 |
 | `s2t-small-librispeech` | `siebert` | 4 | 4 / 2 (6) | 0.20 | 3,745.2 | 17,631.4 | 18,757.9 | 17,631.4 | Yes | 0.3108 |
+| `s2t-small-librispeech` | `siebert` | 4 | 4 / 4 (8) | 0.20 | — | 12,546.7 | — | 12,546.7 | Yes | 0.3108 |
 | `s2t-small-librispeech` | `tabularisai` | 4 | 2 / 4 (6) | 0.20 | 2,691.1 | 16,380.6 | 19,439.2 | 16,380.6 | Yes | 0.3362 |
 | `s2t-small-librispeech` | `tabularisai` | 4 | 4 / 2 (6) | 0.20 | 1,940.4 | 11,522.7 | 12,754.5 | 11,522.7 | Yes | 0.3362 |
+| `s2t-small-librispeech` | `tabularisai` | 4 | 4 / 4 (8) | 0.20 | — | 8,972.4 | — | 8,972.4 | Yes | 0.3362 |
 | `whisper-tiny` | `cardiffnlp` | 4 | 2 / 4 (6) | 0.20 | 38,481.6 | 54,928.4 | 59,036.3 | 54,928.4 | Yes | 0.5956 |
-| `whisper-tiny` | `cardiffnlp` | 4 | 4 / 2 (6) | 0.15* | 5,035.7 | 7,687.4 | 8,228.3 | — | Incomplete | 0.5956 |
+| `whisper-tiny` | `cardiffnlp` | 4 | 4 / 2 (6) | 0.20 | — | 6,866.8 | — | 6,866.8 | Yes | 0.5956 |
+| `whisper-tiny` | `cardiffnlp` | 4 | 4 / 4 (8) | 0.20 | — | 16,369.3 | — | 16,369.3 | Yes | 0.5956 |
 | `whisper-tiny` | `distilbert` | 4 | 2 / 4 (6) | 0.15 | 24,831.1 | 34,080.0 | 37,067.1 | 62,291.8 | No | 0.4589 |
+| `whisper-tiny` | `distilbert` | 4 | 4 / 2 (6) | 0.20 | — | 15,683.9 | — | 15,683.9 | Yes | 0.4589 |
+| `whisper-tiny` | `distilbert` | 4 | 4 / 4 (8) | 0.20 | — | 6,350.7 | — | 6,350.7 | Yes | 0.4589 |
 | `whisper-tiny` | `siebert` | 4 | 2 / 4 (6) | 0.20 | 29,944.9 | 42,010.9 | 45,126.7 | 42,010.9 | Yes | 0.3092 |
+| `whisper-tiny` | `siebert` | 4 | 4 / 2 (6) | 0.20 | — | 8,227.6 | — | 8,227.6 | Yes | 0.3092 |
+| `whisper-tiny` | `siebert` | 4 | 4 / 4 (8) | 0.20 | — | 7,744.8 | — | 7,744.8 | Yes | 0.3092 |
 | `whisper-tiny` | `tabularisai` | 4 | 2 / 4 (6) | 0.15 | 25,848.6 | 36,373.4 | 36,709.3 | 69,315.7 | No | 0.3356 |
+| `whisper-tiny` | `tabularisai` | 4 | 4 / 2 (6) | 0.20 | — | 11,885.1 | — | 11,885.1 | Yes | 0.3356 |
+| `whisper-tiny` | `tabularisai` | 4 | 4 / 4 (8) | 0.20 | — | 7,826.5 | — | 7,826.5 | Yes | 0.3356 |
 | `whisper-tiny-onnx` | `cardiffnlp` | 4 | 2 / 4 (6) | 0.00 | — | — | — | 210,961.1 | No | 0.6056 |
+| `whisper-tiny-onnx` | `cardiffnlp` | 4 | 4 / 2 (6) | 0.15 | — | 47,257.8 | — | 62,128.3 | No | 0.6056 |
+| `whisper-tiny-onnx` | `cardiffnlp` | 4 | 4 / 4 (8) | 0.15 | — | 43,067.8 | — | 62,434.4 | No | 0.6056 |
 | `whisper-tiny-onnx` | `distilbert` | 4 | 2 / 4 (6) | 0.00 | — | — | — | 214,662.2 | No | 0.4690 |
+| `whisper-tiny-onnx` | `distilbert` | 4 | 4 / 2 (6) | 0.15 | — | 54,634.4 | — | 67,145.3 | No | 0.4690 |
+| `whisper-tiny-onnx` | `distilbert` | 4 | 4 / 4 (8) | 0.15 | — | 54,366.2 | — | 56,486.8 | No | 0.4690 |
 | `whisper-tiny-onnx` | `siebert` | 4 | 2 / 4 (6) | 0.00 | — | — | — | 209,734.3 | No | 0.3060 |
+| `whisper-tiny-onnx` | `siebert` | 4 | 4 / 2 (6) | 0.10 | — | 35,595.3 | — | 65,437.4 | No | 0.3060 |
+| `whisper-tiny-onnx` | `siebert` | 4 | 4 / 4 (8) | 0.15 | — | 43,901.5 | — | 72,948.2 | No | 0.3060 |
 | `whisper-tiny-onnx` | `tabularisai` | 4 | 2 / 4 (6) | 0.00 | — | — | — | 219,944.7 | No | 0.3304 |
-
-*\*`whisper-tiny + cardiffnlp (b=4, ac=4, sc=2)` completed 0.05, 0.10, and 0.15 RPS; the run stopped before completing 0.20 RPS.*
+| `whisper-tiny-onnx` | `tabularisai` | 4 | 4 / 2 (6) | 0.20 | — | 55,108.4 | — | 55,108.4 | Yes | 0.3304 |
+| `whisper-tiny-onnx` | `tabularisai` | 4 | 4 / 4 (8) | 0.15 | — | 41,311.9 | — | 57,048.7 | No | 0.3304 |
 
 ### 7.2 Gold-Input Ablation & Error Attribution
 Comparing `pseudo_gold` (`whisper-large-v3`) against end-to-end ASR outputs on `test_slice` (Section 1.3):
